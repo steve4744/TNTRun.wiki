@@ -1,0 +1,1 @@
+This is forked from the original version of TNTRun by Shevchick. As that version is no longer supported, this version has been amended to work on Minecraft versions 1.10 and 1.11. Thanks to SimSonic for a couple of commits for version 1.10.
