@@ -41,7 +41,7 @@ The leaderboard will refresh automatically at the rate defined by the Holographi
 
 ## Example HolographicDisplay config
 This is an example of what HolographicDisplay's database.yml may look like with a TNTRun_reloaded leaderboard of player wins.
-```
+```yaml
 TNTRun_Wins:
   location: world, -392.766, 69.283, 162.659
   lines:
