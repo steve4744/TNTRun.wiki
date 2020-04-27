@@ -1,0 +1,19 @@
+# Placeholders
+
+| Placeholder                           | Description                                      |
+|---------------------------------------|--------------------------------------------------|
+|%tntrun\_played% | number of TNTRun games played |
+|%tntrun\_wins% | number of TNTRun games won |
+|%tntrun\_losses% | number of TNTRun games lost |
+|%tntrun\_arena\_count% | number of TNTRun arenas |
+|%tntrun\_player\_count% | number of players currently playing TNTRun |
+|%tntrun\_player\_count\_&lt;arena&gt;% | number of players currently playing arena |
+|%tntrun\_joinfee\_&lt;arena&gt;% | fee required to join arena |
+|%tntrun\_currency\_&lt;arena&gt;% | currency item required to join arena |
+|%tntrun\_doublejumps% | number of doublejumps the player has |
+|%tntrun_leaderboard_wins_player\_&lt;position&gt;% | player at position in "wins" leaderboard |
+|%tntrun_leaderboard_wins_score\_&lt;position&gt;% | number of wins at position in "wins" leaderboard |
+|%tntrun_leaderboard_losses_player\_&lt;position&gt;% | player at position in "losses" leaderboard |
+|%tntrun_leaderboard_losses_score\_&lt;position&gt;% | number of wins at position in "losses" leaderboard |
+|%tntrun_leaderboard_played_player\_&lt;position&gt;% | player at position in "played" leaderboard |
+|%tntrun_leaderboard_played_score\_&lt;position&gt;% | number of wins at position in "played" leaderboard |
