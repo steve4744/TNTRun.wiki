@@ -28,5 +28,28 @@ For example, you can create a hologram from a placeholder for the player with th
 
 ## To create a Holographic Leaderboard for TNTRun_reloaded
 First create a hologram for the TNTRun leaderboard:
-`/hd create TNTRun_Wins TNTRun Leaderboard`
+```
+/hd create TNTRun_Wins TNTRun Leaderboard
+```
+Add a line for each position you want on the leaderboard:
+```
+/hd addline TNTRun_Wins {slowest}&6%tntrun_leaderboard_wins_player_1% &f: &c%tntrun_leaderboard_wins_score_1%
+/hd addline TNTRun_Wins {slowest}&6%tntrun_leaderboard_wins_player_2% &f: &c%tntrun_leaderboard_wins_score_2%
+/hd addline TNTRun_Wins {slowest}&6%tntrun_leaderboard_wins_player_3% &f: &c%tntrun_leaderboard_wins_score_3%
+```
+The leaderboard will refresh automatically at the rate defined by the Holographic Extension plugin.
+
+## Example HolographicDisplay config
+This is an example of what HolographicDisplay's database.yml may look like with a TNTRun_reloaded leaderboard of player wins.
+```
+TNTRun_Wins:
+  location: world, -392.766, 69.283, 162.659
+  lines:
+  - '&6&lTNTRun_reloaded Wins'
+  - '{slowest} &6%tntrun_leaderboard_wins_player_1% &f: &c%tntrun_leaderboard_wins_score_1%'
+  - '{slowest} &6%tntrun_leaderboard_wins_player_2% &f: &c%tntrun_leaderboard_wins_score_2%'
+  - '{slowest} &6%tntrun_leaderboard_wins_player_3% &f: &c%tntrun_leaderboard_wins_score_3%'
+```
+
+
 
