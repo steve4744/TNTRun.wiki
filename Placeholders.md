@@ -1,5 +1,5 @@
 # Placeholders
-
+This is the list of placeholders in the latest release of TNTRun_reloaded. Not all placeholders are available in older versions of the plugin.
 | Placeholder                           | Description                                      |
 |---------------------------------------|--------------------------------------------------|
 |%tntrun\_played% | number of TNTRun games played |
