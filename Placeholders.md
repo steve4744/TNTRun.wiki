@@ -1,4 +1,4 @@
-# Placeholders
+# List of TNTRun_reloaded placeholders
 This is the list of placeholders in the latest release of TNTRun_reloaded. Not all placeholders are available in older versions of the plugin.
 | Placeholder                           | Description                                      |
 |---------------------------------------|--------------------------------------------------|
