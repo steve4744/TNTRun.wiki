@@ -40,7 +40,7 @@ Add a line for each position you want on the leaderboard:
 The leaderboard will refresh automatically at the rate defined by the Holographic Extension plugin.
 
 ## Example HolographicDisplay config
-This is an example of what HolographicDisplay's database.yml may look like with a TNTRun_reloaded leaderboard of player wins.
+This is an example of what HolographicDisplay's _database.yml_ may look like with a TNTRun_reloaded leaderboard of player wins.
 ```yaml
 TNTRun_Wins:
   location: world, -392.766, 69.283, 162.659
