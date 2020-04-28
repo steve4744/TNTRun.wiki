@@ -1,0 +1,153 @@
+This is the default configuration file for TNTRun_reloaded.
+```yaml
+special:
+   # use bossbar to display arena messages and countdown
+   UseBossBar: true
+   # set the bossbar color, or have random colors
+   BossBarColor: RANDOM
+   # use splash titles for join/leave
+   UseTitle: true
+   # use scoreboard to display in-game stats
+   UseScoreboard: true
+   # enable metrics (bStats)
+   Metrics: true
+   # check for new version of TNTRun_reloaded on Spigot
+   CheckForNewVersion: true
+# Use player's rank in chat messages
+UseRankInChat:
+   enabled: false
+   usegroup: true
+   useprefix: false
+shop:
+   name: '&6&lTNTRun &f&lSHOP'
+   size: 27
+   doublejump:
+      maxdoublejumps: 10
+   # log every shop purchase to console
+   logpurchases: false
+   # remove player's purchase if player leaves before game starts
+   onleave:
+      removepurchase: false
+   # item to use to show player's monetary balance in shop
+   showmoneyitem: GOLD_INGOT
+# give players free doublejumps when arena starts
+freedoublejumps:
+   enabled: false
+   amount: 10
+# run server commands on win
+commandsonwin:
+- say {PLAYER} won TNTRun
+- say Congratulations...
+# set duration (seconds) for fireworks on win (max=4)
+fireworksonwin:
+   enabled: true
+   duration: 4
+# broadcast win to whom:
+# 2 = server, 1 = only arena players, 0 = no broadcast message
+broadcastwinlevel: 2
+# configure arena join menu
+menu:
+   item: TNT
+   panecolor: LIGHT_BLUE
+# configure sounds
+sounds:
+  arenastart:
+     enabled: true
+     sound: ENTITY_PLAYER_LEVELUP
+     volume: 10
+     pitch: 1.0
+  itemselect:
+     enabled: true
+     sound: UI_BUTTON_CLICK
+     volume: 1
+     pitch: 1.0
+  blockbreak:
+     enabled: true
+     sound: BLOCK_SAND_BREAK
+     volume: 5
+     pitch: 1.0
+# if enabled, all players in arena teleport to arena spawn when countdown = 5 seconds
+anticamping:
+   enabled: true
+# set max entries displayed by leaderboard command
+leaderboard:
+  maxentries = 10
+# set GUI items while waiting for arena start
+items:
+   vote:
+      use: true
+      material: DIAMOND
+      name: '&2&lVOTE'
+      slot: 0
+   info:
+      use: true
+      material: EMERALD
+      name: '&2&lINFO'
+      slot: 1
+   shop:
+      use: true
+      material: NETHER_STAR
+      name: '&2&lSHOP'
+      slot: 2
+   stats:
+      use: true
+      material: REDSTONE
+      name: '&2&lSTATS'
+      slot: 3
+   heads:
+      use: true
+      material: GLOWSTONE_DUST
+      name: '&e&lHEADSPLUS'
+      slot: 4
+   leave:
+      material: GREEN_BED
+      name: '&2&lLEAVE'
+      slot: 8
+# set scoreboard text
+scoreboard:
+   header: '&6&lTNTRUN'
+   displaydoublejumps: false
+   waiting:
+  - '&fWelcome to TNTRun'
+   - '&a '
+   - '&fArena: &6&l{ARENA}'
+   - '&b '
+   - '&fPlayers: &a&l{PS}&7&l/&c&l{MPS}'
+   - '&c '
+   - '&fVotes required: &a&l{VOTES}'
+   - '&d'
+   - '&fStarting in: &6&l{COUNT}'
+   playing:
+  - '&fPlaying TNTRun'
+   - '&fon arena: &6&l{ARENA}'
+   - '&b '
+   - '&fPlayers: &a&l{PS}&7&l/&c&l{MPS}'
+   - '&c '
+   - '&fLost Players: &a&l{LOST}'
+   - '&2 '
+   - '&fEnd in: &c&l{LIMIT}'
+# set database to 'file' or 'sql'
+database: file
+MySQL:
+   host: host
+   port: 12345
+   name: tntrun
+   user: root
+   pass: password
+   useSSL: false
+# set sign text
+signs:
+   prefix: '&6&lTNTRun'
+   join: '[Join]'
+   status:
+      disabled: '&cDisabled'
+      ingame: '&c&l{PS}&8/&c&l{MPS}'
+      regenerating: '&6&lRegen...'
+      waiting: '&a&l{PS}&8/&a&l{MPS}'
+# bungeecord settings
+bungeecord:
+  enabled: false
+  hub: lobby
+  useMOTD: true
+  stopserver: false
+```
