@@ -1,4 +1,4 @@
-## List of TNTRun_reloaded placeholders
+### List of TNTRun_reloaded placeholders
 This is the list of placeholders in the latest release of TNTRun_reloaded. Not all placeholders are available in older versions of the plugin.
 | Placeholder                           | Description                                      |
 |---------------------------------------|--------------------------------------------------|
@@ -18,7 +18,7 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun_leaderboard_played_player\_&lt;position&gt;% | player at position in "played" leaderboard |
 |%tntrun_leaderboard_played_score\_&lt;position&gt;% | number of wins at position in "played" leaderboard |
 
-## Creating holograms using the placeholders
+### Creating holograms using the placeholders
 This can be done using HolographicDisplays together with the HolographicExtension plugin. You also need to download ProtocolLib if you don't already have it.
 
 For example, you can create a hologram from a placeholder for the player with the most wins by using placeholder _%tntrun_leaderboard_wins_player_1%_.
@@ -26,7 +26,7 @@ For example, you can create a hologram from a placeholder for the player with th
 /hd create TNTRun_Leader {slowest}%tntrun_leaderboard_wins_player_1%
 ```
 
-## To create a Holographic Leaderboard for TNTRun_reloaded
+### To create a Holographic Leaderboard for TNTRun_reloaded
 First create a hologram for the TNTRun leaderboard:
 ```
 /hd create TNTRun_Wins TNTRun Leaderboard
@@ -39,7 +39,7 @@ Add a line for each position you want on the leaderboard:
 ```
 The leaderboard will refresh automatically at the rate defined by the Holographic Extension plugin.
 
-## Example HolographicDisplay config
+### Example HolographicDisplay config
 This is an example of what HolographicDisplay's _database.yml_ may look like with a TNTRun_reloaded leaderboard of player wins.
 ```yaml
 TNTRun_Wins:
