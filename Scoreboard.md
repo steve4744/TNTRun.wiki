@@ -1,0 +1,42 @@
+There are 2 scoreboards, one is displayed while the players are waiting for the game to start, and one when the game is in progress. Both can be configured/translated in the _config.yml_ file.
+
+Setting displaydoublejumps to true will add a scoreboard entry displaying the number of doublejumps the player has remaining. 
+
+The text and colour codes can be changed, but not the placeholders such as {ARENA}, {PS} and {VOTES}.
+
+From version 9.0, standard PlaceholderAPI placeholders can also be used in the scoreboard. In the example below, the player's monetary balance is displayed in the waiting scoreboard. This will update if the player purchases shop items or heads from the HeadsPlus menu.
+### Section from _config.yml_:
+```yaml
+# set scoreboard text
+scoreboard:
+  # Scoreboard Title
+   header: '&6&lTNTRUN'
+   displaydoublejumps: true
+   # Waiting scoreboard config
+   waiting:
+  - '&fWelcome to TNTRun'                  # title message
+   - '&a '
+   - '&fArena: &6&l{ARENA}'                # arena name
+   - '&b '
+   - '&fPlayers: &a&l{PS}&7&l/&c&l{MPS}'   # players in arena and max players
+   - '&c '
+   - '&fVotes required: &a&l{VOTES}'       # number of required to force-start arena
+   - '&d'
+   - '&fStarting in: &6&l{COUNT}'          # countdown to game start
+   - '&e '
+   - '&fDouble Jumps: &6&l{DJ}'            # number of doublejumps remaining
+   - '&f '
+   - '&fMoney: %vault_eco_balance%'        # Example placeholder displaying player's balance
+   # Playing scoreboard config
+   playing:
+  - '&fPlaying TNTRun'
+   - '&fon arena: &6&l{ARENA}'             # Scoreboard title with arena name
+   - '&b '
+   - '&fPlayers: &a&l{PS}&7&l/&c&l{MPS}'   # players still active and max players
+   - '&c '
+   - '&fLost Players: &a&l{LOST}'          # count of players that have lost
+   - '&d '
+   - '&fEnd in: &c&l{LIMIT}'               # seconds remaining before game ends
+   - '&e '
+   - '&fDouble Jumps: &6&l{DJ}'            # number of doublejumps remaining
+ ```
