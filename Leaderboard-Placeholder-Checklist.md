@@ -10,8 +10,7 @@ If the leaderboard placeholders don't appear to work, the following is a list of
       `HolographicDisplays v2.4.1`<br>
       `HolographicExtension v1.10.8`<br> 
       `ProtocolLib v4.5.0`<br>
-      `TNTRun_reloaded v9.0`
-
+      `TNTRun_reloaded v9.0`<br><br>
 
 4) If `Expansion-TNTRun.jar` is present in folder `plugins/PlaceholderAPI/expansions`, stop the server, delete the expansion, and restart the server. It is no longer required and can cause issues with some placeholders.
 
