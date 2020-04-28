@@ -1,4 +1,6 @@
-Each sign is created as in the picture below. The Join sign colours are configurable in _config.yml_, and the Leaderboard sign colours and text in _messages.yml_. The Leaderboard sign will automatically refresh at the end of each game.
+Each sign is created as in the picture below left. If the join sign and leaderboard signs are created correctly they should like like the signs in the picture below right.
+
+The join sign colours are configurable in _config.yml_, and the leaderboard sign colours and text in _messages.yml_. The leaderboard sign will automatically refresh at the end of each game.
 
 The leave and vote signs have largely been superseded by using inventory items but can still be used if required.
 
