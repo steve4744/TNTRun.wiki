@@ -24,7 +24,7 @@ tntrun.joinmenu:
 tntrun.start:
     description: allow players to start an arena before the minimum players is reached
     default: op
-tntrun.doublejumps.5
+tntrun.doublejumps.5:
     description: players with this permission can have up to 5 doublejumps. The number 5 can be replaced with any number up to the maximum allowed doublejumps.
     default: true
 ```
