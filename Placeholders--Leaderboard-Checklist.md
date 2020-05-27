@@ -16,7 +16,7 @@ If the leaderboard placeholders don't appear to work, the following is a list of
 
 5) Check there are no startup errors in the console log relating to the above plugins.
 
-6) Confirm a simple placeholder works by running `/papi parse me %tntrun_version%` - this should return `9.0`.
+6) Confirm a simple placeholder works by running `/papi parse me %tntrun_version%` - this should return `9.1`.
 
 7) Repeat with a leaderboard placeholder `/papi parse me %tntrun_leaderboard_wins_player_1%` - this should return a player name.
 <br><br>
