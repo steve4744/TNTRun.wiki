@@ -9,10 +9,16 @@ The plugin features a customisable shop where players can buy items such as doub
 
 Optionally, a fee can be set to join each arena, which can be monetary or any Minecraft item such gold_nuggets. Rewards for winning the game can be set to any combination of coins, materials, XP or a command based reward. Scoreboards, leaderboards, placeholders and holograms are fully supported (see the Dependencies section below).
 
+***
+***
+
 ## Support
 Issues can be created on GitHub and can also be reported in the discussion pages on SpigotMC.
 
 TNTRun_reloaded also has a Discord Server where you can make suggestions, discuss features or ask for support - https://discord.gg/wFYSAS4
+
+***
+***
 
 ## Translations
 TNTRun_reloaded can be translated into any language by manually editing the _messages.yml_ file using the language of your choice. 
