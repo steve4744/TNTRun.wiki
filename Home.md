@@ -7,4 +7,12 @@ The following description and features apply to the latest release. Many of the 
 
 The plugin features a customisable shop where players can buy items such as double-jumps, splash potions and snowballs (with knockback), an option to enable PVP in an arena, and interfaces with HeadsPlus (by ThatsMusic99) allowing players to buy/wear custom heads during the game.
 
-Optionally, a fee can be set to join each arena, which can be monetary or any minecraft item such gold_nuggets. Rewards for winning the game can be set to any combination of coins, materials, XP or a command based reward. Scoreboards, leaderboards, placeholders and holograms are fully supported (see the Dependencies section below).
+Optionally, a fee can be set to join each arena, which can be monetary or any Minecraft item such gold_nuggets. Rewards for winning the game can be set to any combination of coins, materials, XP or a command based reward. Scoreboards, leaderboards, placeholders and holograms are fully supported (see the Dependencies section below).
+
+##Support
+Issues can be created on GitHub and can also be reported in the discussion pages on SpigotMC.
+TNTRun_reloaded also has a Discord Server where you can make suggestions, discuss features or ask for support - https://discord.gg/wFYSAS4
+
+##Translations
+TNTRun_reloaded can be translated into any language by manually editing the messages.yml file using the language of your choice. If you would like to contribute to the project by translating the messages file into your own language, then by updating the appropriate file on gitlocalize.com, your translations will be included with the plugin jar file. See the Translations page for details on how to do this.
+
