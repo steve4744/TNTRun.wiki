@@ -1,6 +1,10 @@
 ## TNTRun_reloaded
-This was originally forked from the (now unsupported) TNTRun by Shevchik for Minecraft v1.9 and has been improved and updated as new versions of Minecraft have been released, so that it supports all Minecraft versions from 1.8 through to 1.16.3.
+TNTRun is a highly configurable, fully automated minigame for Minecraft servers. Traditionally players start on a layer of sand supported by TNT blocks, although any combination of blocks can be used, and every block that they step on disappears. If a player falls through a hole, he/she will continue to run on the layer below. Once a player falls through the final layer he/she loses the game and becomes a spectator for the remainder of the game. The last player remaining wins the game.
 
-However, as a result of the huge number of changes brought in by Mojang in Minecraft v1.13, a decision was made to drop on-going support for older versions of Minecraft. Therefore, a legacy version was created which would continue to work on Minecraft 1.8 - 1.12, while the new version was developed for Minecraft 1.13 onwards. All future development work will be done on the new version and not back-ported to the legacy version.
+This fork was created in 2016 from the unsupported TNTRun by Shevchik for Minecraft v1.10, and has been improved and updated as new versions of Minecraft have been released. The latest version of TNTRun_reloaded supports all Minecraft versions from 1.13 to 1.16.3, while the legacy version is supported for servers running Minecraft versions from 1.8 through to 1.12.2.
 
-The legacy version of TNTRun_reloaded (Version 6.8.x) is the final release to support all Minecraft versions from 1.8 through to 1.12.2. This version is still available for download and will still be supported where possible.
+The following description and features apply to the latest release. Many of the features will not be present in the legacy version which is maintained and supported on an 'as is' basis, and will only be updated if a bug is reported or an existing feature breaks.
+
+The plugin features a customisable shop where players can buy items such as double-jumps, splash potions and snowballs (with knockback), an option to enable PVP in an arena, and interfaces with HeadsPlus (by ThatsMusic99) allowing players to buy/wear custom heads during the game.
+
+Optionally, a fee can be set to join each arena, which can be monetary or any minecraft item such gold_nuggets. Rewards for winning the game can be set to any combination of coins, materials, XP or a command based reward. Scoreboards, leaderboards, placeholders and holograms are fully supported (see the Dependencies section below).
