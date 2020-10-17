@@ -7,7 +7,9 @@ Setting it manually will require the config and messages files to be reloaded wi
 
 
 ## Translations
-The following language options are available. If you wish to contribute to the project by providing a translation, click the language you wish to contribute, and it will take you to the relevant page on gitlocalize.com.
+If you would like to contribute to the project by providing a translation in your native language, click the language you wish to contribute, and it will take you to the relevant page on gitlocalize.com.
+
+The following language options are most of those available from gitlocalize. If your language is not listed, contact me on discord and your translated file can be uploaded manually.
 
 | Language                          | Language Code | Progress                             |
 |-----------------------------------|:-------------:|--------------------------------------|
