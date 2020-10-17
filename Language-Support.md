@@ -11,6 +11,7 @@ If you would like to contribute to the project by providing a translation in you
 
 The following language options are most of those available from gitlocalize. If your language is not listed, contact me on discord and your translated file can be uploaded manually.
 
+
 | Language                          | Language Code | Progress                             |
 |-----------------------------------|:-------------:|--------------------------------------|
 |English | en_GB | default 100% |
