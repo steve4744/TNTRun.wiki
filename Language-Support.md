@@ -38,6 +38,4 @@ The following language options are most of those available from GitLocalize. If 
 <br><br>
 Once into the GitLocalize editing screen, select the field on the right-hand side for each message you wish to translate, make the changes and click "Submit".
 
-https://imgur.com/qDzZ08f
-
 Once all the updates are done, click the "Create Review Request" button, and your changes will be submitted for review and subsequently included with the plugin.
