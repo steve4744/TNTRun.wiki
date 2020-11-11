@@ -1,9 +1,9 @@
 ## Setting the language
-The default language is English (en-GB). This can  be changed by running the command `/trsetup setlanguage` and selecting the language code from the options below. Alternatively it can be set manually by editing the _config.yml_ file, for example to set the language to French:
+The in-game default language is English (en-GB). This can  be changed by running the command `/trsetup setlanguage` and selecting one of the translated language codes from the options below. Alternatively it can be set manually by editing the _config.yml_ file, for example to set the language to French:
 ```
 language: fr
 ```
-Setting it manually will require the config and messages files to be reloaded with the reload commands. If an unsupported language is selected, it will revert to the default language.
+Setting it manually will require the config and messages files to be reloaded with the reload commands. If an unsupported or untranslated language is selected, it will revert to the default language.
 
 
 ## Translations
