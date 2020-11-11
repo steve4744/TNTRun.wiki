@@ -36,8 +36,7 @@ The following language options are most of those available from GitLocalize. If 
 |[Welsh](https://gitlocalize.com/repo/5420/cy/src/main/resources/lang/en_GB) | cy | ![gitlocalized ](https://gitlocalize.com/repo/5420/cy/badge.svg)
 
 
-Select the field on the right-hand side for the message you wish to translate, make the changes and click "Submit".
+Select the field on the right-hand side for each message you wish to translate, make the changes and click "Submit".
 
-![example](https://imgur.com/a/37qiaNb)
 
 Once all the updates are done, click the "Create Review Request" button, and your changes will be submitted for review and subsequently included with the plugin.
