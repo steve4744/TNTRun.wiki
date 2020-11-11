@@ -34,3 +34,9 @@ The following language options are most of those available from GitLocalize. If 
 |[Spanish, Spain](https://gitlocalize.com/repo/5420/es-ES/src/main/resources/lang/en_GB) | es-ES | ![gitlocalized ](https://gitlocalize.com/repo/5420/es-ES/badge.svg)
 |[Swedish](https://gitlocalize.com/repo/5420/sv/src/main/resources/lang/en_GB) | sv | ![gitlocalized ](https://gitlocalize.com/repo/5420/sv/badge.svg)
 |[Welsh](https://gitlocalize.com/repo/5420/cy/src/main/resources/lang/en_GB) | cy | ![gitlocalized ](https://gitlocalize.com/repo/5420/cy/badge.svg)
+
+
+Select the field on the right-hand side for the message you wish to translate, make the changes and click "Submit".
+![](https://imgur.com/a/37qiaNb)
+
+Once all the updates are done, click the "Create Review Request" button, and your changes will be submitted for review and subsequently included with the plugin.
