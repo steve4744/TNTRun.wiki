@@ -150,4 +150,12 @@ bungeecord:
   hub: lobby
   useMOTD: true
   stopserver: false
+# currency symbols to use with message strings
+currency:
+  prefix: ''
+  suffix: ' coins'
+# default language file
+language: en-GB
+# setting debug to true will log more verbose messages to the console
+debug: false
 ```
