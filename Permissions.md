@@ -27,4 +27,10 @@ tntrun.start:
 tntrun.doublejumps.5:
     description: players with this permission can have up to 5 doublejumps. The number 5 can be replaced with any number up to the maximum allowed doublejumps.
     default: true
+tntrun.spectate:
+    description: allow players to join the arena as a spectator
+    default: op
+tntrun.listrewards:
+    description: allow players to list the arena rewards
+    default: true
 ```
