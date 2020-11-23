@@ -6,5 +6,4 @@ The leave and vote signs have largely been superseded by using inventory items b
 
 The lobby and autojoin signs were added in version 8.7.
 
-![](https://www.spigotmc.org/attachments/2019-12-19_15-37-03-png.474511/)
-![](https://www.spigotmc.org/attachments/signs212-png.503202/)
+![image](https://user-images.githubusercontent.com/6975392/99962569-50d6f900-2d88-11eb-890f-0cee740de617.png)
