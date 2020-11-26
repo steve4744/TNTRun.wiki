@@ -16,7 +16,7 @@ The following language options are most of those available from GitLocalize. If 
 
 | Language                          | Language Code | Progress                             |
 |-----------------------------------|:-------------:|--------------------------------------|
-|English | en_GB | default 100% |
+|English | en-GB | default 100% |
 |[Arabic](https://gitlocalize.com/repo/5420/ar/src/main/resources/lang/en-GB) | ar | ![gitlocalized ](https://gitlocalize.com/repo/5420/ar/badge.svg)
 |[Czech](https://gitlocalize.com/repo/5420/cs/src/main/resources/lang/en-GB) | cs | ![gitlocalized ](https://gitlocalize.com/repo/5420/cs/badge.svg)
 |[Danish](https://gitlocalize.com/repo/5420/da/src/main/resources/lang/en-GB) | da | ![gitlocalized ](https://gitlocalize.com/repo/5420/da/badge.svg)
