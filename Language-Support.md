@@ -33,7 +33,6 @@ The following language options are most of those available from GitLocalize. If 
 |[Portugese](https://gitlocalize.com/repo/5420/pt/src/main/resources/lang/en-GB) | pt | ![gitlocalized ](https://gitlocalize.com/repo/5420/pt/badge.svg)
 |[Russian](https://gitlocalize.com/repo/5420/ru/src/main/resources/lang/en-GB) | ru | ![gitlocalized ](https://gitlocalize.com/repo/5420/ru/badge.svg)
 |[Spanish](https://gitlocalize.com/repo/5420/es/src/main/resources/lang/en-GB) | es | ![gitlocalized ](https://gitlocalize.com/repo/5420/es/badge.svg)
-|[Spanish, Spain](https://gitlocalize.com/repo/5420/es-ES/src/main/resources/lang/en-GB) | es-ES | ![gitlocalized ](https://gitlocalize.com/repo/5420/es-ES/badge.svg)
 |[Swedish](https://gitlocalize.com/repo/5420/sv/src/main/resources/lang/en-GB) | sv | ![gitlocalized ](https://gitlocalize.com/repo/5420/sv/badge.svg)
 |[Welsh](https://gitlocalize.com/repo/5420/cy/src/main/resources/lang/en-GB) | cy | ![gitlocalized ](https://gitlocalize.com/repo/5420/cy/badge.svg)
 
