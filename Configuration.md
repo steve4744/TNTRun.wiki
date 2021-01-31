@@ -1,6 +1,7 @@
 This is the default configuration file for TNTRun_reloaded.
 ```yaml
 special:
+   #
    # use bossbar to display arena messages and countdown
    UseBossBar: true
    #
@@ -35,37 +36,47 @@ shop:
    size: 27
    doublejump:
       maxdoublejumps: 10
+   #
    # log every shop purchase to console
    logpurchases: false
+   #
    # remove player's purchase if player leaves before game starts
    onleave:
       removepurchase: false
+   #
    # item to use to show player's monetary balance in shop
    showmoneyitem: GOLD_INGOT
+#
 # give players free doublejumps when arena starts
 freedoublejumps:
    enabled: false
    amount: 10
+#
 # run server commands on win
 commandsonwin:
 - say {PLAYER} won TNTRun
 - say Congratulations...
+#
 # set duration (seconds) for fireworks on win (max=4)
 fireworksonwin:
    enabled: true
    duration: 4
+#
 # broadcast win to whom:
 # 2 = server, 1 = only arena players, 0 = no broadcast message
 broadcastwinlevel: 2
+#
 # broadcast clickable invitation to join arena message when first player joins an arena
 invitationmessage:
   enabled: false
+#
 # configure arena join menu
 menu:
    item: TNT
    pvpitem: IRON_BLOCK
    panecolor: LIGHT_BLUE
    includedisabled: false
+#
 # configure sounds
 sounds:
   arenastart:
@@ -83,12 +94,15 @@ sounds:
      sound: BLOCK_SAND_BREAK
      volume: 5
      pitch: 1.0
+#
 # if enabled, all players in arena teleport to arena spawn when countdown = 5 seconds
 anticamping:
    enabled: true
+#
 # set max entries displayed by leaderboard command
 leaderboard:
   maxentries = 10
+#
 # set GUI items while waiting for arena start
 items:
    vote:
@@ -121,6 +135,7 @@ items:
       material: GREEN_BED
       name: '&2&lLEAVE'
       slot: 8
+#
 # set scoreboard text
 scoreboard:
    header: '&6&lTNTRUN'
@@ -144,7 +159,8 @@ scoreboard:
    - '&fLost Players: &a&l{LOST}'
    - '&2 '
    - '&fEnd in: &c&l{LIMIT}'
-# set database to 'file' or 'sql'
+#
+# configure stats - set database to 'file' (to use stats.yml) or 'sql' (to use a MySQL database)
 database: file
 MySQL:
    host: host
@@ -155,6 +171,7 @@ MySQL:
    pass: password
    useSSL: false
    flags: allowPublicKeyRetrieval=true
+#
 # set sign text. If a join sign is placed on a STAINED_GLASS block, the colour of the block
 # can be configured to reflect the status of the arena
 signs:
@@ -170,18 +187,22 @@ signs:
       ingame: ''
       starting: ''
       waiting: ''
+#
 # bungeecord settings
 bungeecord:
   enabled: false
   hub: lobby
   useMOTD: true
   stopserver: false
+#
 # currency symbols to use with message strings
 currency:
   prefix: ''
   suffix: ' coins'
+#
 # default language file
 language: en-GB
+#
 # setting debug to true will log more verbose messages to the console
 debug: false
 ```
