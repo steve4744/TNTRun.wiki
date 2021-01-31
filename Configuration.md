@@ -9,15 +9,19 @@ special:
    UseTitle: true
    # use scoreboard to display in-game stats
    UseScoreboard: true
+   # using permission "tntrun.doublejumps.n" where n is an integer will limit the number of doublejumps
+   # a player will receive up to the max allowed. Applies to free and shop doublejumps.
+   UseDoubleJumpPermissions: false
    # enable metrics (bStats)
    Metrics: true
    # check for new version of TNTRun_reloaded on Spigot
    CheckForNewVersion: true
-# Use player's rank in chat messages
+# use player's rank in chat messages
 UseRankInChat:
    enabled: false
    usegroup: true
    useprefix: false
+# in-game shop configuration
 shop:
    name: '&6&lTNTRun &f&lSHOP'
    size: 27
@@ -45,10 +49,15 @@ fireworksonwin:
 # broadcast win to whom:
 # 2 = server, 1 = only arena players, 0 = no broadcast message
 broadcastwinlevel: 2
+# broadcast clickable invitation to join arena message when first player joins an arena
+invitationmessage:
+  enabled: false
 # configure arena join menu
 menu:
    item: TNT
+   pvpitem: IRON_BLOCK
    panecolor: LIGHT_BLUE
+   includedisabled: false
 # configure sounds
 sounds:
   arenastart:
@@ -100,6 +109,7 @@ items:
       name: '&e&lHEADSPLUS'
       slot: 4
    leave:
+      use: true
       material: GREEN_BED
       name: '&2&lLEAVE'
       slot: 8
@@ -132,10 +142,13 @@ MySQL:
    host: host
    port: 12345
    name: tntrun
+   table: stats
    user: root
    pass: password
    useSSL: false
-# set sign text
+   flags: allowPublicKeyRetrieval=true
+# set sign text. If a join sign is placed on a STAINED_GLASS block, the colour of the block
+# can be configured to reflect the status of the arena
 signs:
    prefix: '&6&lTNTRun'
    join: '[Join]'
@@ -144,6 +157,11 @@ signs:
       ingame: '&c&l{PS}&8/&c&l{MPS}'
       regenerating: '&6&lRegen...'
       waiting: '&a&l{PS}&8/&a&l{MPS}'
+   blockcolour:
+      disabled: ''
+      ingame: ''
+      starting: ''
+      waiting: ''
 # bungeecord settings
 bungeecord:
   enabled: false
