@@ -3,24 +3,32 @@ This is the default configuration file for TNTRun_reloaded.
 special:
    # use bossbar to display arena messages and countdown
    UseBossBar: true
+   #
    # set the bossbar color, or have random colors
    BossBarColor: RANDOM
+   #
    # use splash titles for join/leave
    UseTitle: true
+   #
    # use scoreboard to display in-game stats
    UseScoreboard: true
+   #
    # using permission "tntrun.doublejumps.n" where n is an integer will limit the number of doublejumps
    # a player will receive up to the max allowed. Applies to free and shop doublejumps.
    UseDoubleJumpPermissions: false
+   #
    # enable metrics (bStats)
    Metrics: true
+   #
    # check for new version of TNTRun_reloaded on Spigot
    CheckForNewVersion: true
+#
 # use player's rank in chat messages
 UseRankInChat:
    enabled: false
    usegroup: true
    useprefix: false
+#
 # in-game shop configuration
 shop:
    name: '&6&lTNTRun &f&lSHOP'
