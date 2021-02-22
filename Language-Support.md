@@ -40,8 +40,8 @@ The following language options are most of those available from GitLocalize. If 
 
 
 ## Using GitLocalize
-First, if you don't already have one, create an account on GitHub.com.
-Then go to gitlocalize.com and login using your GitHub account.
+First, if you don't already have one, create an account on GitHub.com.<br>
+Then go to gitlocalize.com and login using your GitHub account.<br>
 Return to this page and click the link to the language you want to contribute to.
 You will see a link to "messages.yml", click to open the file in edit mode.
 Once into the GitLocalize editing screen, select the field on the right-hand side for each message you wish to translate, make the changes and click "Submit".
