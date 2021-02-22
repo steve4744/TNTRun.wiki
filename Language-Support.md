@@ -23,7 +23,7 @@ The following language options are most of those available from GitLocalize. If 
 |[Czech](https://gitlocalize.com/repo/5420/cs/src/main/resources/lang/en-GB) | cs | ![gitlocalized ](https://gitlocalize.com/repo/5420/cs/badge.svg)
 |[Danish](https://gitlocalize.com/repo/5420/da/src/main/resources/lang/en-GB) | da | ![gitlocalized ](https://gitlocalize.com/repo/5420/da/badge.svg)
 |[Dutch](https://gitlocalize.com/repo/5420/nl/src/main/resources/lang/en-GB) | nl | ![gitlocalized ](https://gitlocalize.com/repo/5420/nl/badge.svg)
-|[English, United States](https://gitlocalize.com/repo/5420/en-US/src/main/resources/lang/en-GB) | en-US | ![gitlocalized ](https://gitlocalize.com/repo/5420/en-US/badge.svg)
+|[English, United States](https://gitlocalize.com/repo/5420/en-US/src/main/resources/lang/en-GB) | en-US | ![gitlocalized ](https://gitlocalize.com/repo/5420/en-us/badge.svg)
 |[Finnish](https://gitlocalize.com/repo/5420/fi/src/main/resources/lang/en-GB) | fi | ![gitlocalized ](https://gitlocalize.com/repo/5420/fi/badge.svg)
 |[French](https://gitlocalize.com/repo/5420/fr/src/main/resources/lang/en-GB) | fr | ![gitlocalized ](https://gitlocalize.com/repo/5420/fr/badge.svg)
 |[German](https://gitlocalize.com/repo/5420/de/src/main/resources/lang/en-GB) | de | ![gitlocalized ](https://gitlocalize.com/repo/5420/de/badge.svg)
