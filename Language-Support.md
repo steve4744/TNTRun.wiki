@@ -18,8 +18,8 @@ The following language options are most of those available from GitLocalize. If 
 |-----------------------------------|:-------------:|--------------------------------------|
 |English | en-GB | default 100% |
 |[Arabic](https://gitlocalize.com/repo/5420/ar/src/main/resources/lang/en-GB) | ar | ![gitlocalized ](https://gitlocalize.com/repo/5420/ar/badge.svg)
-|[Chinese, China](https://gitlocalize.com/repo/5420/zh-CN/src/main/resources/lang/en-GB) | zh-CN | ![gitlocalized ](https://gitlocalize.com/repo/5420/cs/badge.svg)
-|[Chinese, Taiwan](https://gitlocalize.com/repo/5420/zh-TW/src/main/resources/lang/en-GB) | zh-TW | ![gitlocalized ](https://gitlocalize.com/repo/5420/cs/badge.svg)
+|[Chinese, China](https://gitlocalize.com/repo/5420/zh-CN/src/main/resources/lang/en-GB) | zh-CN | ![gitlocalized ](https://gitlocalize.com/repo/5420/zh-cn/badge.svg)
+|[Chinese, Taiwan](https://gitlocalize.com/repo/5420/zh-TW/src/main/resources/lang/en-GB) | zh-TW | ![gitlocalized ](https://gitlocalize.com/repo/5420/zh-tw/badge.svg)
 |[Czech](https://gitlocalize.com/repo/5420/cs/src/main/resources/lang/en-GB) | cs | ![gitlocalized ](https://gitlocalize.com/repo/5420/cs/badge.svg)
 |[Danish](https://gitlocalize.com/repo/5420/da/src/main/resources/lang/en-GB) | da | ![gitlocalized ](https://gitlocalize.com/repo/5420/da/badge.svg)
 |[Dutch](https://gitlocalize.com/repo/5420/nl/src/main/resources/lang/en-GB) | nl | ![gitlocalized ](https://gitlocalize.com/repo/5420/nl/badge.svg)
