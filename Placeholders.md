@@ -18,10 +18,14 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun\_doublejumps% | number of doublejumps the player has |
 |%tntrun_leaderboard_wins_player\_&lt;position&gt;% | player at position in "wins" leaderboard |
 |%tntrun_leaderboard_wins_score\_&lt;position&gt;% | number of wins at position in "wins" leaderboard |
+|%tntrun_leaderboard_wins_rank\_&lt;position&gt;% | rank of player at position in "wins" leaderboard |
 |%tntrun_leaderboard_losses_player\_&lt;position&gt;% | player at position in "losses" leaderboard |
 |%tntrun_leaderboard_losses_score\_&lt;position&gt;% | number of wins at position in "losses" leaderboard |
+|%tntrun_leaderboard_losses_rank\_&lt;position&gt;% | rank of player at position in "losses" leaderboard |
 |%tntrun_leaderboard_played_player\_&lt;position&gt;% | player at position in "played" leaderboard |
 |%tntrun_leaderboard_played_score\_&lt;position&gt;% | number of wins at position in "played" leaderboard |
+|%tntrun_leaderboard_played_rank\_&lt;position&gt;% | rank of player at position in "played" leaderboard |
+
 
 ***
 
