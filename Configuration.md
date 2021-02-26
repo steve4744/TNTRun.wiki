@@ -57,7 +57,7 @@ commandsonwin:
 - say {PLAYER} won TNTRun
 - say Congratulations...
 #
-# set duration (seconds) for fireworks on win (max=4)
+# set duration (seconds) for fireworks on win
 fireworksonwin:
    enabled: true
    duration: 4
@@ -69,6 +69,10 @@ broadcastwinlevel: 2
 # broadcast clickable invitation to join arena message when first player joins an arena
 invitationmessage:
   enabled: false
+  # if true, players join as spectators if arena is already running
+  allowspectate: false
+  # if true, players already playing TNTRun will not receive the message
+  excludeplayers: false
 #
 # configure arena join menu
 menu:
@@ -140,6 +144,7 @@ items:
 scoreboard:
    header: '&6&lTNTRUN'
    displaydoublejumps: false
+   removefromspectators: true
    waiting:
   - '&fWelcome to TNTRun'
    - '&a '
