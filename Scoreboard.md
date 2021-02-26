@@ -12,6 +12,7 @@ scoreboard:
   # Scoreboard Title
    header: '&6&lTNTRUN'
    displaydoublejumps: true
+   removefromspectators: true
    # Waiting scoreboard config
    waiting:
   - '&fWelcome to TNTRun'                  # title message
