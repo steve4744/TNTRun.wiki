@@ -5,7 +5,7 @@ It can also be changed by running the command `/trsetup setlanguage` and selecti
 ```
 language: fr
 ```
-After setting the language the messages file should be reloaded by running the `/trsetup reloadmsg` command. If an unsupported or untranslated language is selected, it will revert to the default language.
+In both cases, the current _messages.yml_ file should be manually backed up (if required) and then deleted first. After setting the language the messages file should be reloaded by running the `/trsetup reloadmsg` command. If an unsupported or untranslated language is selected, it will revert to the default language.
 
 
 ## Translations
