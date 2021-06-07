@@ -6,6 +6,7 @@ The following list of features applies to the latest release and so not all feat
     Force-start voting system
     Force-start command with permission
     Custom Events
+    Parties
     Join fee can be set per arena
     Join fee currency can be money or Minecraft material
     Configurable anti-camping system
