@@ -26,16 +26,16 @@ The available options to `/tr party` are listed below.
 ```
 
 ## Notes
-Only the party leader can `invite`, `kick` and `unkick` players.
+* Only the party leader can `invite`, `kick` and `unkick` players.
 
-Party members will join the same arena as the party leader provided they satisfy the standard conditions to join the arena (max players not exceeded, have access to the arena world, are not already in a different TNTRun arena, etc.)
+* Party members will join the same arena as the party leader provided they satisfy the standard conditions to join the arena (max players not exceeded, have access to the arena world, are not already in a different TNTRun arena, etc.)
 
-Kicked players are free to create or join other parties, but will not be allowed to rejoin the party from which they were kicked until "unkicked" by the party leader.
+* Kicked players are free to create or join other parties, but will not be allowed to rejoin the party from which they were kicked until "unkicked" by the party leader.
 
-If the party leader leaves the party, then all party members automatically leave and the party is deleted.
+* If the party leader leaves the party, then all party members automatically leave and the party is deleted.
 
-Parties are transient and will no longer exist following a server restart.
+* Parties are transient and will no longer exist following a server restart.
 
-The party commands do not apply to bungee mode, (as the hub server would not normally have TNTRun_reloaded installed), and the same functionality can already be achieved by using 3rd party plugins.
+* The party commands do not apply to bungee mode, (as the hub server would not normally have TNTRun_reloaded installed), and the same functionality can already be achieved by using 3rd party plugins.
 
 
