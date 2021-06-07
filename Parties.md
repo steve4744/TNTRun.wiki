@@ -1,6 +1,8 @@
-Players can create parties and invite other players to join their party. The player creating the party is the party leader. The invited players will receive an invitation in chat to either "Accept" or "Decline" the party invitation. If they click on "Accept" they will join the party and the party leader will receive notification that the player has accepted and has joined the party.
+Players can create parties and invite other players to join their party. The player creating the party is the party leader. 
 
-Players that have accepted the party invitation (party members) will then automatically join the same arena as the party leader.
+The invited players will receive an invitation in chat to either `Accept` or `Decline` the party invitation. If they click on `Accept` they will join the party and the party leader will receive notification that the player has accepted has become a party member.
+
+When the party leader joins a TNTRun_reloaded arena, all party members will then automatically join the same arena.
 
 ## Configuration
 Parties can be enabled/disabled in the config:
@@ -28,7 +30,9 @@ Only the party leader can `invite`, `kick` and `unkick` players.
 
 Party members will join the same arena as the party leader provided they satisfy the standard conditions to join the arena (max players not exceeded, have access to the arena world, are not already in a different TNTRun arena, etc.)
 
-If the party leader leaves the party, then the party is disbanded and deleted.
+Kicked players are free to create or join other parties, but will not be allowed to rejoin the party from which they were kicked until "unkicked" by the party leader.
+
+If the party leader leaves the party, then all party members automatically leave and the party is deleted.
 
 Parties are transient and will no longer exist following a server restart.
 
