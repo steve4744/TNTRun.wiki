@@ -1,6 +1,6 @@
 Players can create parties and invite other players to join their party. The player creating the party is the party leader. 
 
-The invited players will receive an invitation in chat to either `Accept` or `Decline` the party invitation. If they click on `Accept` they will join the party and the party leader will receive notification that the player has accepted has become a party member.
+The invited players will receive an invitation in chat to either `Accept` or `Decline` the party invitation. If they click on `Accept` they will join the party and the party leader will receive notification that the player has accepted the invitation and has become a party member.
 
 When the party leader joins a TNTRun_reloaded arena, all party members will then automatically join the same arena.
 
