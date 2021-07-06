@@ -6,6 +6,7 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun\_played% | number of TNTRun games played |
 |%tntrun\_wins% | number of TNTRun games won |
 |%tntrun\_losses% | number of TNTRun games lost |
+|%tntrun\_current\_arena% | name of arena the player is currently in |
 |%tntrun\_arena\_count% | number of TNTRun arenas |
 |%tntrun\_pvp\_arena\_count% | number of PVP TNTRun arenas |
 |%tntrun\_nopvp\_arena\_count% | number of non-PVP TNTRun arenas |
