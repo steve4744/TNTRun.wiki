@@ -17,6 +17,9 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun\_joinfee\_&lt;arena&gt;% | fee required to join arena |
 |%tntrun\_currency\_&lt;arena&gt;% | currency item required to join arena |
 |%tntrun\_doublejumps% | number of doublejumps the player has |
+|%tntrun_allplayers\_&lt;arena&gt;% | list of all players in the arena |
+|%tntrun_players\_&lt;arena&gt;% | list of active players in the arena |
+|%tntrun_spectators\_&lt;arena&gt;% | list of spectators in the arena |
 |%tntrun_leaderboard_wins_player\_&lt;position&gt;% | player at position in "wins" leaderboard |
 |%tntrun_leaderboard_wins_score\_&lt;position&gt;% | number of wins at position in "wins" leaderboard |
 |%tntrun_leaderboard_wins_rank\_&lt;position&gt;% | rank of player at position in "wins" leaderboard |
