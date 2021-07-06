@@ -26,6 +26,7 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun_leaderboard_played_player\_&lt;position&gt;% | player at position in "played" leaderboard |
 |%tntrun_leaderboard_played_score\_&lt;position&gt;% | number of wins at position in "played" leaderboard |
 |%tntrun_leaderboard_played_rank\_&lt;position&gt;% | rank of player at position in "played" leaderboard |
+|%tntrun\_version% | version number of the TNTRun_reloaded plugin |
 
 
 ***
