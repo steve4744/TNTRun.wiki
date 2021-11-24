@@ -21,6 +21,8 @@ The available options to `/tr party` are listed below.
 /tr party kick {player} - kick the player from the party
 /tr party unkick {player} - allow a kicked player to rejoin a party
 /tr party info - list information about your current party
+/tr party accept {player}
+/tr party decline {player}
 ```
 
 ## Notes
