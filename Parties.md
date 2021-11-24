@@ -32,6 +32,8 @@ The available options to `/tr party` are listed below.
 
 * Kicked players are free to create or join other parties, but will not be allowed to rejoin the party from which they were kicked until "unkicked" by the party leader.
 
+* If a player leaves a party, they can only rejoin the same party if they receive a new invitation from the party leader.
+
 * If the party leader leaves the party, then all party members automatically leave and the party is deleted.
 
 * Parties are transient and will no longer exist following a server restart.
