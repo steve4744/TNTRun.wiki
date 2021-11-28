@@ -24,10 +24,16 @@ special:
    # check for new version of TNTRun_reloaded on Spigot
    CheckForNewVersion: true
 #
+# use player's exp bar to display the countdown and/or time remaining
+usexpbar:
+  countdown: true
+  timelimit: true
+#
 # use player's rank in chat messages
 UseRankInChat:
    enabled: false
    usegroup: true
+   groupcolormeta: false
    useprefix: false
 #
 # in-game shop configuration
@@ -73,6 +79,12 @@ invitationmessage:
   allowspectate: false
   # if true, players already playing TNTRun will not receive the message
   excludeplayers: false
+  # if true, the origininating player will not receive the message
+  excludeoriginator: false
+#
+# if enabled players can create and join TNTRun parties
+parties:
+  enabled: true
 #
 # configure arena join menu
 menu:
@@ -102,10 +114,16 @@ sounds:
 # if enabled, all players in arena teleport to arena spawn when countdown = 5 seconds
 anticamping:
    enabled: true
+   teleporttime: 5
 #
 # set max entries displayed by leaderboard command
 leaderboard:
   maxentries = 10
+#
+# control the size of the doublejumps
+doublejumps:
+  multiplier: 1.5
+  height: 0.7
 #
 # set GUI items while waiting for arena start
 items:
@@ -139,6 +157,11 @@ items:
       material: GREEN_BED
       name: '&2&lLEAVE'
       slot: 8
+   tracker:
+      use: true
+      material: COMPASS
+      name: '&e&lPlayer Tracker'
+      slot: 5
 #
 # set scoreboard text
 scoreboard:
@@ -176,6 +199,7 @@ MySQL:
    pass: password
    useSSL: false
    flags: allowPublicKeyRetrieval=true
+   legacyDriver: true
 #
 # set sign text. If a join sign is placed on a STAINED_GLASS block, the colour of the block
 # can be configured to reflect the status of the arena
@@ -192,13 +216,16 @@ signs:
       ingame: ''
       starting: ''
       waiting: ''
+   allowspectate: false
 #
 # bungeecord settings
 bungeecord:
-  enabled: false
-  hub: lobby
-  useMOTD: true
-  stopserver: false
+   enabled: false
+   hub: lobby
+   useMOTD: true
+   useUUID: false
+   stopserver: false
+   randomarena: true
 #
 # currency symbols to use with message strings
 currency:
