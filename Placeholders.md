@@ -30,6 +30,8 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun_leaderboard_played_score\_&lt;position&gt;% | number of wins at position in "played" leaderboard |
 |%tntrun_leaderboard_played_rank\_&lt;position&gt;% | rank of player at position in "played" leaderboard |
 |%tntrun\_status\_&lt;arena&gt;% | current status of the arena |
+|%tntrun\_pvp\_status\_&lt;arena&gt;% | PVP status of the arena (enabled or disabled) |
+|%tntrun\_damage\_status\_&lt;arena&gt;% | damage status of the arena (yes, no or zero) |
 |%tntrun\_version% | version number of the TNTRun_reloaded plugin |
 
 
