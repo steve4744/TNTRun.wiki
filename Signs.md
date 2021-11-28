@@ -8,7 +8,7 @@ If a join sign is placed on a STAINED_GLASS block, the glass colour can be confi
 ```
 signs:
   blockcolour:
-    disabled: ''
+    disabled: BLACK
     ingame: RED
     starting: ''
     waiting: GREEN
