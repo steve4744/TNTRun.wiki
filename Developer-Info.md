@@ -38,7 +38,7 @@ PartyAPI.createParty(player);
 PartyAPI.inviteToParty(player, name_of_player_to_invite);
 ```
 
-**Join a party.** 
+**Join a party.** <br>
 A party can only be joined if an invitation has been sent by the party leader:
 ```
 PartyAPI.joinParty(player, name_of_party_leader);
