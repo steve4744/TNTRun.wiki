@@ -32,6 +32,7 @@ Create a party. The player creating the party is the party leader:
 PartyAPI.createParty(player);
 ```
 
+
 Invite someone to join your party:
 ```
 PartyAPI.inviteToParty(player, name_of_player_to_invite);
