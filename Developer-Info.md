@@ -26,20 +26,23 @@ Import the party API class:
 ```
 import tntrun.api.PartyAPI;
 ```
-Create a party. The player creating the party is the party leader.
+Create a party. The player creating the party is the party leader:
 ```
 PartyAPI.createParty(player);
 ```
-Invite someone to join your party.
+Invite someone to join your party:
 ```
 PartyAPI.inviteToParty(player, name_of_player_to_invite);
 ```
-Join a party. A party can only be joined if an invitation has been sent by the party leader.
+Join a party. A party can only be joined if an invitation has been sent by the party leader:
 ```
 PartyAPI.joinParty(player, name_of_party_leader);
 ```
-Leave a party. If the party leader leaves then the party is deleted.
+Leave a party. If the party leader leaves then the party is deleted:
 ```
 PartyAPI.leaveParty(player);
 ```
+
+
+
 
