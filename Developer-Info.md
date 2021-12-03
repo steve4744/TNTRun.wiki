@@ -26,13 +26,12 @@ Import the party API class:
 ```
 import tntrun.api.PartyAPI;
 ```
-
+<br><br>
 Create a party. The player creating the party is the party leader:
 ```
 PartyAPI.createParty(player);
 ```
-
-
+<br><br>
 Invite someone to join your party:
 ```
 PartyAPI.inviteToParty(player, name_of_player_to_invite);
