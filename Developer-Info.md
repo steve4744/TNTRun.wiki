@@ -18,5 +18,11 @@ Dependency Info:
 </dependency>
 ```
 ## TNTRun_reloaded API
-In progress.
+This is a work in progress. The TNTRun_reloaded party commands are avaialable in the API.
+
+#Party API
+```
+import tntrun.api.PartyAPI
+```
+
 
