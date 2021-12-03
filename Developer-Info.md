@@ -23,33 +23,29 @@ This is a work in progress. The TNTRun_reloaded party commands are available in 
 ### Party API
 
 **Import the party API class**:
----
 ```
 import tntrun.api.PartyAPI;
 ```
 
 **Create a party.**
-___
+
 The player creating the party is the party leader:
 ```
 PartyAPI.createParty(player);
 ```
 
 **Invite someone to join your party**:
-***
 ```
 PartyAPI.inviteToParty(player, name_of_player_to_invite);
 ```
 
 **Join a party.**
----
 A party can only be joined if an invitation has been sent by the party leader:
 ```
 PartyAPI.joinParty(player, name_of_party_leader);
 ```
 
 **Leave a party.**
-___
 If the party leader leaves then the party is deleted:
 ```
 PartyAPI.leaveParty(player);
