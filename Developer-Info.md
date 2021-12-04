@@ -46,8 +46,7 @@ A party can only be joined if an invitation has been sent by the party leader:
 PartyAPI.joinParty(player, name_of_party_leader);
 ```
 
-[Leave a party](https://github.com/steve4744/TNTRun/wiki/Developer-Info/#party-api)
-
+[Leave a party](https://github.com/steve4744/TNTRun/wiki/Developer-Info/#party-api) 
 If the party leader leaves then the party is deleted:
 ```
 PartyAPI.leaveParty(player);
