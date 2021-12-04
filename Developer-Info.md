@@ -27,8 +27,7 @@ This is a work in progress. The TNTRun_reloaded party commands are available in 
 import tntrun.api.PartyAPI;
 ```
 
-[Create a party](https://github.com/steve4744/TNTRun/wiki/Developer-Info/#party-api)
-
+[Create a party](https://github.com/steve4744/TNTRun/wiki/Developer-Info/#party-api)  
 The player creating the party is the party leader:
 ```
 PartyAPI.createParty(player);
@@ -39,8 +38,7 @@ PartyAPI.createParty(player);
 PartyAPI.inviteToParty(player, name_of_player_to_invite);
 ```
 
-[Join a party](https://github.com/steve4744/TNTRun/wiki/Developer-Info/#party-api)
-
+[Join a party](https://github.com/steve4744/TNTRun/wiki/Developer-Info/#party-api)  
 A party can only be joined if an invitation has been sent by the party leader:
 ```
 PartyAPI.joinParty(player, name_of_party_leader);
