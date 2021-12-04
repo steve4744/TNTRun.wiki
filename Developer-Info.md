@@ -22,7 +22,7 @@ This is a work in progress. The TNTRun_reloaded party commands are available in 
 
 ### Party API
 
-**Import the party API class**
+[Import the party API class](https://github.com/steve4744/TNTRun/wiki/Developer-Info/_edit#party-api)
 ```
 import tntrun.api.PartyAPI;
 ```
