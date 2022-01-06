@@ -28,7 +28,7 @@ The following language options are some of those available on Crowdin. If your l
 |[French](https://crowdin.com/project/tntrunreloaded/fr) | fr-FR | ![gitlocalized ](https://gitlocalize.com/repo/5420/fr/badge.svg)
 |[German](https://crowdin.com/project/tntrunreloaded/de) | de-DE | ![gitlocalized ](https://gitlocalize.com/repo/5420/de/badge.svg)
 |[Italian](https://crowdin.com/project/tntrunreloaded/it) | it-IT | ![gitlocalized ](https://gitlocalize.com/repo/5420/it/badge.svg)
-|[Japanese](https://crowdin.com/project/tntrunreloaded/ja) | ja-JP | ![ja translation](https://img.shields.io/badge/dynamic/json?color=blue&label=crowdin ja-JP&style=flat&query=%24.progress.10.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
+|[Japanese](https://crowdin.com/project/tntrunreloaded/ja) | ja-JP | ![ja translation](https://img.shields.io/badge/dynamic/json?color=blue&label='crowdin ja-JP'&style=flat&query=%24.progress.10.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Korean](https://crowdin.com/project/tntrunreloaded/ko) | ko-KR | ![gitlocalized ](https://gitlocalize.com/repo/5420/ko/badge.svg)
 |[Norwegian](https://crowdin.com/project/tntrunreloaded/no) | no-NO | ![gitlocalized ](https://gitlocalize.com/repo/5420/no/badge.svg)
 |[Polish](https://crowdin.com/project/tntrunreloaded/pl) | pl-PL | ![gitlocalized ](https://gitlocalize.com/repo/5420/pl/badge.svg)
