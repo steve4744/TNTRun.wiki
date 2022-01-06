@@ -11,7 +11,7 @@ In both cases, the current _messages.yml_ file should be manually backed up (if 
 ## Translations
 If you would like to contribute to the project by providing a translation in your native language, click the language you wish to contribute, and it will take you to the relevant page on **crowdin.com**. You will need to create an account and/or login to Crowdin.
 
-The following language options are some of those available on Crowdin. If your language is not listed, contact me on discord and I can add the language you require, or I can manually upload your translated file into Crowdin.
+The following language options are some of those available on Crowdin. If your language is not listed, contact me and I can add the language you require, or I can manually upload your translated file into Crowdin.
 
 
 | Language                          | Language Code | Progress                             |
