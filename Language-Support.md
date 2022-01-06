@@ -34,7 +34,7 @@ The following language options are some of those available on Crowdin. If your l
 |[Polish](https://crowdin.com/project/tntrunreloaded/pl) | pl-PL | ![gitlocalized ](https://gitlocalize.com/repo/5420/pl/badge.svg)
 |[Portugese](https://crowdin.com/project/tntrunreloaded/pt-PT) | pt-PT | ![gitlocalized ](https://gitlocalize.com/repo/5420/pt/badge.svg)
 |[Russian](https://crowdin.com/project/tntrunreloaded/ru) | ru-RU | ![gitlocalized ](https://gitlocalize.com/repo/5420/ru/badge.svg)
-|[Spanish](https://crowdin.com/project/tntrunreloaded/es-ES) | es-ES | ![gitlocalized ](https://gitlocalize.com/repo/5420/es/badge.svg)
+|[Spanish](https://crowdin.com/project/tntrunreloaded/es-ES) | es-ES | ![es-ES translation](https://img.shields.io/badge/dynamic/json?color=blue&label=es-ES&style=flat&query=%24.progress.6.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Swedish](https://crowdin.com/project/tntrunreloaded/sv-SE) | sv-SE | ![gitlocalized ](https://gitlocalize.com/repo/5420/sv/badge.svg)
 |[Welsh](https://crowdin.com/project/tntrunreloaded/cy) | cy-GB | ![gitlocalized ](https://gitlocalize.com/repo/5420/cy/badge.svg)
 
