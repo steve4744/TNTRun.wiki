@@ -16,7 +16,7 @@ The following language options are some of those available on Crowdin. If your l
 
 | Language                          | Language Code | Progress                             |
 |-----------------------------------|:-------------:|--------------------------------------|
-|English | en-GB | default 100% |
+|English | en-GB | https://img.shields.io/badge/default-100%25-brightgreen |
 |[Arabic](https://crowdin.com/project/tntrunreloaded/ar-SA) | ar-SA | ![ar-SA translation](https://img.shields.io/badge/dynamic/json?color=yellow&label=ar-SA&style=flat&query=%24.progress.0.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Chinese, China](https://crowdin.com/project/tntrunreloaded/zh-CN) | zh-CN | ![zh-CN translation](https://img.shields.io/badge/dynamic/json?color=blue&label=zh-CN&style=flat&query=%24.progress.18.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Chinese, Taiwan](https://crowdin.com/project/tntrunreloaded/zh-TW) | zh-TW | ![zh-TW translation](https://img.shields.io/badge/dynamic/json?color=blue&label=zh-TW&style=flat&query=%24.progress.19.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
