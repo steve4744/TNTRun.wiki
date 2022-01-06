@@ -39,16 +39,7 @@ The following language options are some of those available on Crowdin. If your l
 |[Welsh](https://crowdin.com/project/tntrunreloaded/cy) | cy-GB | ![gitlocalized ](https://gitlocalize.com/repo/5420/cy/badge.svg)
 
 
-## Using GitLocalize
-First, if you don't already have one, create an account on GitHub.com.<br>
-Then go to gitlocalize.com and login using your GitHub account.<br>
-Return to this page and click the link to the language you want to contribute to.<br>
-You will see a link to "messages.yml", click to open the file in edit mode.<br>
-Once into the GitLocalize editing screen, select the field on the right-hand side for each message you wish to translate, make the changes and click "Submit".
+## Using Crowdin
+First, if you don't already have one, create an account on crowdin.com.<br>
 
-
-![gitlocalize example](https://user-images.githubusercontent.com/6975392/98850982-80633880-244d-11eb-811b-c07737860a61.png)
-
-
-Once all the updates are done, click the "Create Review Request" button, and your changes will be submitted for review and subsequently included with the plugin.
-Thank you.
+In progress........
