@@ -23,7 +23,7 @@ TNTRun_reloaded also has a Discord Server where you can make suggestions, discus
 ## Translations
 TNTRun_reloaded can be translated into any language by manually editing the _messages.yml_ file using the language of your choice. 
 
-If you would like to contribute to the project by translating the messages file into your own language, then by updating the appropriate file on [gitlocalize](gitlocalize.com), your translations will be included with the plugin jar file. 
+If you would like to contribute to the project by translating the messages file into your own language, then by updating the appropriate file on [Crowdin](https://crowdin.com/project/tntrunreloaded), your translations, once approved, will be included with the next release of the plugin jar file. 
 
 See the Language Support page for details on how to do this.
 
