@@ -46,6 +46,8 @@ In progress........
 
 
 ## Translators
+Thanks to the following people for supporting the project with translations in their native language.
+
 * wumingyo, Melfoxblue - Chinese and Taiwanese
 * Divergente - French
 * crafter23456, zermarvt - German
