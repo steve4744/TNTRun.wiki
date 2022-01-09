@@ -13,7 +13,7 @@ Dependency Info:
 <dependency>
     <groupId>io.github.steve4744</groupId>
     <artifactId>TNTRun_reloaded</artifactId>
-    <version>9.16-SNAPSHOT</version>
+    <version>9.18-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
