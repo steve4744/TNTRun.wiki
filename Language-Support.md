@@ -46,7 +46,7 @@ In progress........
 
 
 ## Translators
-Thanks to the following people for supporting the project with translations in their native language.
+Thanks to the following people for supporting the project with translations in their native languages.
 
 * wumingyo, Melfoxblue - Chinese and Taiwanese
 * Divergente - French
