@@ -55,4 +55,4 @@ Thanks to the following people for supporting the project with translations in t
 * hoehoetvhss - Korean
 * themarwik - Norwegian
 * mrtajniak - Polish
-* Tio Piñi - Spanish
+* TioPiñi   - Spanish
