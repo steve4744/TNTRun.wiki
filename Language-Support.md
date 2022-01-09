@@ -49,9 +49,9 @@ In progress........
 Thanks to the following people for supporting the project with translations in their native languages.
 
 * wumingyo, Melfoxblue - Chinese and Taiwanese
-* Divergente &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - French
+* Divergente &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - French
 * crafter23456, zermarvt - German
-* namakemono-san &nbsp; &nbsp; &nbsp; - Japanese
+* namakemono-san &nbsp; &nbsp; &nbsp; &nbsp; - Japanese
 * hoehoetvhss - Korean
 * themarwik - Norwegian
 * mrtajniak - Polish
