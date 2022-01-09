@@ -49,10 +49,10 @@ In progress........
 Thanks to the following people for supporting the project with translations in their native languages.
 
 * wumingyo, Melfoxblue - Chinese and Taiwanese
-* Divergente &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - French
+* Divergente - French
 * crafter23456, zermarvt - German
-* namakemono-san &nbsp; &nbsp; &nbsp; &nbsp; - Japanese
+* namakemono-san - Japanese
 * hoehoetvhss - Korean
 * themarwik - Norwegian
-* mrtajniak - Polish
-* TioPiñi &nbsp; &nbsp; - Spanish
+* mrtajniak -> Polish
+* TioPiñi -> Spanish
