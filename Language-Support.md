@@ -43,3 +43,14 @@ The following language options are some of those available on Crowdin. If your l
 First, if you don't already have one, create an account on crowdin.com.<br>
 
 In progress........
+
+
+## Translators
+* wumingyo, Melfoxblue - Chinese and Taiwanese
+* Divergente - French
+* crafter23456, zermarvt - German
+* namakemono-san - Japanese
+* hoehoetvhss - Korean
+* themarwik - Norwegian
+* mrtajniak - Polish
+* Tio Piñi - Spanish
