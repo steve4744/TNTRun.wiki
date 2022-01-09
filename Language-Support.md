@@ -48,10 +48,10 @@ In progress........
 ## Translators
 Thanks to the following people for supporting the project with translations in their native languages.
 
-* wumingyo, Melfoxblue &nbsp; - Chinese and Taiwanese
-* Divergente &nbsp; &nbsp; &nbsp; &nbsp; - French
+* wumingyo, Melfoxblue - Chinese and Taiwanese
+* Divergente &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - French
 * crafter23456, zermarvt - German
-* namakemono-san - Japanese
+* namakemono-san &nbsp; &nbsp; &nbsp; - Japanese
 * hoehoetvhss - Korean
 * themarwik - Norwegian
 * mrtajniak - Polish
