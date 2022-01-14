@@ -49,7 +49,7 @@ In progress........
 Thanks to the following people for supporting the project with translations in their native languages.
 
 * wumingyo, Melfoxblue &rarr; Chinese and Taiwanese
-* Divergente &rarr; French
+* Divergente, Adrien(Skywok) &rarr; French
 * crafter23456, zermarvt &rarr; German
 * namakemono-san &rarr; Japanese
 * hoehoetvhss &rarr; Korean
