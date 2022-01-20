@@ -20,7 +20,7 @@ The following language options are some of those available on Crowdin. If your l
 |[Arabic](https://crowdin.com/project/tntrunreloaded/ar-SA) | ar-SA | ![ar-SA translation](https://img.shields.io/badge/dynamic/json?color=yellow&label=ar-SA&style=flat&query=%24.progress.0.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Chinese, China](https://crowdin.com/project/tntrunreloaded/zh-CN) | zh-CN | ![zh-CN translation](https://img.shields.io/badge/dynamic/json?color=blue&label=zh-CN&style=flat&query=%24.progress.18.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Chinese, Taiwan](https://crowdin.com/project/tntrunreloaded/zh-TW) | zh-TW | ![zh-TW translation](https://img.shields.io/badge/dynamic/json?color=blue&label=zh-TW&style=flat&query=%24.progress.19.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
-|[Czech](https://crowdin.com/project/tntrunreloaded/cs) | cs-CZ | ![cs translation](https://img.shields.io/badge/dynamic/json?color=yellow&label=cs-CZ&style=flat&query=%24.progress.1.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
+|[Czech](https://crowdin.com/project/tntrunreloaded/cs) | cs-CZ | ![cs translation](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=cs-CZ&style=flat&query=%24.progress.1.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Danish](https://crowdin.com/project/tntrunreloaded/da) | da-DK | ![da translation](https://img.shields.io/badge/dynamic/json?color=yellow&label=da-DK&style=flat&query=%24.progress.3.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Dutch](https://crowdin.com/project/tntrunreloaded/nl) | nl-NL | ![nl translation](https://img.shields.io/badge/dynamic/json?color=yellow&label=nl-NL&style=flat&query=%24.progress.12.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[English, United States](https://crowdin.com/project/tntrunreloaded/en-US) | en-US | ![en-US translation](https://img.shields.io/badge/dynamic/json?color=yellow&label=en-US&style=flat&query=%24.progress.5.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
@@ -49,6 +49,7 @@ In progress........
 Thanks to the following people for supporting the project with translations in their native languages.
 
 * wumingyo, Melfoxblue &rarr; Chinese and Taiwanese
+* ArminosaurusCZ &rarr; Czech
 * Divergente, Adrien(Skywok) &rarr; French
 * crafter23456, zermarvt &rarr; German
 * namakemono-san &rarr; Japanese
