@@ -48,7 +48,7 @@ In progress........
 ## Translators
 Thanks to the following people for supporting the project with translations in their native languages.
 
-* wumingyo, Melfoxblue &rarr; Chinese and Taiwanese
+* wumingyo, Melfoxblue, stevesensei &rarr; Chinese and Taiwanese
 * ArminosaurusCZ &rarr; Czech
 * Divergente, Adrien(Skywok) &rarr; French
 * crafter23456, zermarvt &rarr; German
