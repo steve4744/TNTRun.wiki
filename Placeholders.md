@@ -38,9 +38,9 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 ***
 
 ### Creating holograms using the placeholders
-This can be done using a plugin such as HolographicDisplays
+The examples below show how this can be done using plugin HolographicDisplays. Other hologram plugins should also work but are untried.
 
-### HolographicDisplays (v3.0.0+)
+### HolographicDisplays (**v3.0.0+**)
 
 For example, you can create a hologram from a placeholder for the player with the most wins by using placeholder _%tntrun_leaderboard_wins_player_1%_.
 ```
@@ -80,8 +80,8 @@ TNTRun_Wins:
 
 ***
 
-### HolographicDisplays (v2.4.x)
-With this older version placeholders are not natively supported by HolographicDisplays, so you will also need plugins HolographicExtension and ProtocolLib.
+### HolographicDisplays (**v2.4.x**)
+With this older version placeholders are not natively supported by HolographicDisplays, so you will also need plugins **HolographicExtension** and **ProtocolLib**.
 
 For example, you can create a hologram from a placeholder for the player with the most wins by using placeholder _%tntrun_leaderboard_wins_player_1%_.
 ```
