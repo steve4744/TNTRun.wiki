@@ -38,7 +38,49 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 ***
 
 ### Creating holograms using the placeholders
-This can be done using HolographicDisplays together with the HolographicExtension plugin. You also need to download ProtocolLib if you don't already have it.
+This can be done using a plugin such as HolographicDisplays (v3.0.0+)
+
+For example, you can create a hologram from a placeholder for the player with the most wins by using placeholder _%tntrun_leaderboard_wins_player_1%_.
+```
+/hd create TNTRun_Leader {papi: tntrun_leaderboard_wins_player_1}
+```
+
+***
+
+### To create a Holographic Leaderboard for TNTRun_reloaded
+
+First create a hologram for the TNTRun leaderboard:
+```
+/hd create TNTRun_Wins TNTRun Leaderboard
+```
+Add a line for each position you want on the leaderboard:
+```
+/hd addline TNTRun_Wins &6{papi: tntrun_leaderboard_wins_player_1} &f: &c{papi: tntrun_leaderboard_wins_score_1}
+/hd addline TNTRun_Wins &6{papi: tntrun_leaderboard_wins_player_2} &f: &c{papi: tntrun_leaderboard_wins_score_2}
+/hd addline TNTRun_Wins &6{papi: tntrun_leaderboard_wins_player_3} &f: &c{papi: tntrun_leaderboard_wins_score_3}
+```
+The leaderboard will refresh automatically every tick. This is a known issue with v3.0.0 and should be configurable in a later release of HolographicDisplays.
+
+***
+
+### Example HolographicDisplay config
+
+This is an example of what HolographicDisplay's _database.yml_ may look like with a TNTRun_reloaded leaderboard of player wins.
+```yaml
+TNTRun_Wins:
+  location: world, -392.766, 69.283, 162.659
+  lines:
+  - '&6&lTNTRun_reloaded Wins'
+  - '&6{papi: tntrun_leaderboard_wins_player_1} &f: &c{papi: tntrun_leaderboard_wins_score_1}'
+  - '&6{papi: tntrun_leaderboard_wins_player_2} &f: &c{papi: tntrun_leaderboard_wins_score_2}'
+  - '&6{papi: tntrun_leaderboard_wins_player_3} &f: &c{papi: tntrun_leaderboard_wins_score_3}'
+```
+
+***
+
+
+### HolographicDisplays (v2.4.x)
+With this older version placeholders are not natively supported by HolographicDisplays, so you will also need plugins HolographicExtension and ProtocolLib.
 
 For example, you can create a hologram from a placeholder for the player with the most wins by using placeholder _%tntrun_leaderboard_wins_player_1%_.
 ```
