@@ -60,4 +60,4 @@ Thanks to the following people for supporting the project with translations in t
 * themarwik &rarr; Norwegian
 * mrtajniak &rarr; Polish
 * TioPiñi &rarr; Spanish
-* DanteMinecraft &rarr; Swedish
+* DanteMinecraft, Ricardo Sal (ricsal)  &rarr; Swedish
