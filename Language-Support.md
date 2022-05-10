@@ -59,5 +59,6 @@ Thanks to the following people for supporting the project with translations in t
 * hoehoetvhss &rarr; Korean
 * themarwik &rarr; Norwegian
 * mrtajniak &rarr; Polish
+* Ricardo Sal (ricsal)  &rarr; Portuguese
 * TioPiñi &rarr; Spanish
-* DanteMinecraft, Ricardo Sal (ricsal)  &rarr; Swedish
+* DanteMinecraft, GabbelitoV2  &rarr; Swedish
