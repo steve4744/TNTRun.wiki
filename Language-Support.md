@@ -55,6 +55,7 @@ Thanks to the following people for supporting the project with translations in t
 * ItzRobin &rarr; Dutch
 * Divergente, Adrien(Skywok) &rarr; French
 * crafter23456, zermarvt &rarr; German
+* Manu(sodanomanuel06) &rarr; Italian
 * namakemono-san &rarr; Japanese
 * hoehoetvhss &rarr; Korean
 * themarwik &rarr; Norwegian
