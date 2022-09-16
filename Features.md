@@ -16,7 +16,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Full tab completion based on permissions](#)
 1. [Kits - can be enabled per arena](#)
 1. [Heads - interfaces with HeadsPlus plugin](#)
-1. [Signs](#)
+1. [Signs](steve4744/TNTRun/wiki/Signs)
 1. [Configurable per-arena time limit](#)
 1. [Configurable per-arena countdown](#)
 1. [Configurable sounds](#)
