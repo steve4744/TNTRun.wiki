@@ -3,7 +3,7 @@ The following list of features applies to the latest release and so not all feat
     Supports multiple arenas
     Automatic arena regeneration
     Configurable block destroy delay
-    [Force-start voting system](https://github.com/steve4744/TNTRun/wiki/Features#force-start-voting-system)
+    Force-start voting system
     Force-start command with permission
     Custom Events
     Parties
