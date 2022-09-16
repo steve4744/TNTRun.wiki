@@ -1,6 +1,6 @@
 The following list of features applies to the latest release and so not all features will be present in older versions of the plugin.
 
-## Features
+## Index
 1. [Supports multiple arenas](#multiple-arenas)
 1. [Automatic arena regeneration](#automatic-arena-regeneration)
 1. [Configurable block destroy delay](#configurable-block-destroy-delay)
