@@ -36,6 +36,10 @@ The following list of features applies to the latest release and so not all feat
     Bungeecord support
     One player test mode
 
+## Features
+1. [Supports multiple arenas](#multiple-arenas)
+1. [Force-start voting system](#force-start-voting)
+
 ***
 
 ## Force-start voting system
