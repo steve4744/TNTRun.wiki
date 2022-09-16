@@ -41,7 +41,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Automatic arena regeneration](#automatic-arena-regeneration)
 1. [Configurable block destroy delay](#configurable-block-destroy-delay)
 1. [Force-start voting system](#force-start-voting-system)
-1. [Force-start command with permission]
+1. [Force-start command with permission](#)
 1. [Custom Events](#)
 1. [Parties](#)
 1. [Join fee can be set per arena](#)
