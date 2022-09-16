@@ -36,6 +36,8 @@ The following list of features applies to the latest release and so not all feat
     Bungeecord support
     One player test mode
 
+***
+
 ### Force-start voting system
 Players waiting in an arena can vote to force-start the arena before the minimum number of players is reached. The number of votes required is determined by the values of 'votepercent' and 'minplayers' set for the arena.
 
