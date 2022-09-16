@@ -38,7 +38,9 @@ The following list of features applies to the latest release and so not all feat
 
 ## Features
 1. [Supports multiple arenas](#multiple-arenas)
-1. [Force-start voting system](#force-start-voting)
+1. [Automatic arena regeneration](#automatic-arena-regeneration)
+1. [Configurable block destroy delay](#configurable-block-destroy-delay)
+1. [Force-start voting system](#force-start-voting-system)
 
 ***
 
