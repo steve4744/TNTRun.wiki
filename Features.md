@@ -36,3 +36,5 @@ The following list of features applies to the latest release and so not all feat
     Bungeecord support
     One player test mode
 
+## Force-start voting system
+test
