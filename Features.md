@@ -37,4 +37,13 @@ The following list of features applies to the latest release and so not all feat
     One player test mode
 
 ### Force-start voting system
-test
+Players waiting in an arena can vote to force-start the arena before the minimum number of players is reached. The number of votes required is determined by the values of 'votepercent' and 'minplayers' set for the arena.
+
+For example, to allow 2 players to be able to force-start an arena when 'minplayers' is set to 3.
+When the first player votes, the arena will have 1/3 (33%) votes, and when the second player votes the arena will have 2/3 (66%) votes.
+The 'votepercent' should be set to 0.65 (65%) or less to allow the force-start.
+
+If 'minplayers' was changed to 4, two votes would not be enough to force-start the arena because 2/4 (50%) is less than the 'votepercent' (65%).
+In this case 3 votes would be required as 3/4 (75%) is greater than the 'votepercent'.
+
+The value of 'votepercent' is specified as a decimal between 0 and 1. The default is 0.75.
