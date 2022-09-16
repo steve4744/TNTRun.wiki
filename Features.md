@@ -22,7 +22,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Configurable sounds](#)
 1. [Customisable arena join menu](#)
 1. [Autojoin command to join first available arena](#)
-1. [In-game scoreboard](steve4744/TNTrun/wiki/Scoreboard)
+1. [In-game scoreboard](/steve4744/TNTrun/wiki/Scoreboard)
 1. [Titles and bossbars](#)
 1. [Spectator system](#)
 1. [Player stats](#)
