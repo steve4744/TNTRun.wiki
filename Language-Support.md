@@ -50,13 +50,13 @@ In progress........
 Thanks to the following people for supporting the project with translations in their native languages.
 
 * wumingyo, Melfoxblue, stevesensei &rarr; Chinese Simplified
-* wumingyo, Melfoxblue &rarr; Chinese Traditional
+* wumingyo, Melfoxblue, 阿成 (yichengzheng04) &rarr; Chinese Traditional
 * ArminosaurusCZ &rarr; Czech
 * ItzRobin &rarr; Dutch
 * Divergente, Adrien(Skywok) &rarr; French
 * crafter23456, zermarvt &rarr; German
 * Manu(sodanomanuel06) &rarr; Italian
-* namakemono-san &rarr; Japanese
+* namakemono-san, KazufuyuStudio, Ra-gu &rarr; Japanese
 * hoehoetvhss &rarr; Korean
 * themarwik &rarr; Norwegian
 * mrtajniak, olek_azot &rarr; Polish
