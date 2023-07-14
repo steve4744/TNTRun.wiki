@@ -64,3 +64,4 @@ Thanks to the following people for supporting the project with translations in t
 * Ricardo Sal (ricsal)  &rarr; Portuguese
 * TioPiñi &rarr; Spanish
 * DanteMinecraft, GabbelitoV2  &rarr; Swedish
+* Влад Грицишин (xlanyleeet) &rarr; Ukranian
