@@ -14,6 +14,8 @@ This is the list of placeholders in the latest release of TNTRun_reloaded. Not a
 |%tntrun\_pvp\_player\_count% | number of players currently playing PVP TNTRun |
 |%tntrun\_nopvp\_player\_count% | number of players currently playing non-PVP TNTRun |
 |%tntrun\_player\_count\_&lt;arena&gt;% | number of players currently playing arena |
+|%tntrun\_spectator\_count\_&lt;arena&gt;% | number of spectators in arena |
+|%tntrun\_spectator\_count% | number of TNTRun spectators |
 |%tntrun\_joinfee\_&lt;arena&gt;% | fee required to join arena |
 |%tntrun\_currency\_&lt;arena&gt;% | currency item required to join arena |
 |%tntrun\_doublejumps% | number of doublejumps the player has |
