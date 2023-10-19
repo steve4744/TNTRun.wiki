@@ -2,7 +2,7 @@ There are 3 scoreboards, one is displayed while the players are waiting for the 
 
 Setting displaydoublejumps to true will add a scoreboard entry displaying the number of doublejumps the player has remaining. 
 
-The text and colour codes can be changed, but not the placeholders such as {ARENA}, {PS} and {VOTES}. Everything that currently supports colours in the _config.yml_ and _messages.yml_ files can be changed to use Hex/RGB colours, EXCEPT the scoreboard entries.
+The text and colour codes can be changed, but not the placeholders such as {ARENA}, {PS} and {VOTES}. Everything that currently supports colours in the _config.yml_ and _messages.yml_ files can be changed to use Hex/RGB colours, **EXCEPT** the scoreboard entries.
 
 The scoreboard header can still be set, and as an example, the following colour options/formats are supported:
 ```yaml
