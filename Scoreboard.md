@@ -52,4 +52,14 @@ scoreboard:
    - '&fEnd in: &c&l{LIMIT}'               # seconds remaining before game ends
    - '&e '
    - '&fDouble Jumps: &6&l{DJ}'            # number of doublejumps remaining
+# Lobby scoreboard config
+   lobby:
+   - '&fWelcome to the TNTRun lobby'
+   - '&a '
+   - '&fNumber of Arenas: %tntrun_arena_count%'
+   - '&b '
+   - '&fGames played: %tntrun_played%'
+   - '&fGames won: %tntrun_wins%'
+   - '&c '
+   - '&fTNTRun_reloaded v%tntrun_version%'
  ```
