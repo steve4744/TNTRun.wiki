@@ -1,8 +1,20 @@
-There are 2 scoreboards, one is displayed while the players are waiting for the game to start, and one when the game is in progress. Both can be configured/translated in the _config.yml_ file.
+There are 3 scoreboards, one is displayed while the players are waiting for the game to start, one when the game is in progress, and a lobby scoreboard displayed when a player joins the TNTRun lobby. All can be configured/translated in the _config.yml_ file.
 
 Setting displaydoublejumps to true will add a scoreboard entry displaying the number of doublejumps the player has remaining. 
 
-The text and colour codes can be changed, but not the placeholders such as {ARENA}, {PS} and {VOTES}.
+The text and colour codes can be changed, but not the placeholders such as {ARENA}, {PS} and {VOTES}. Everything that currently supports colours in the _config.yml_ and _messages.yml_ files can be changed to use Hex/RGB colours, EXCEPT the scoreboard entries.
+
+The scoreboard header can still be set, and as an example, the following colour options/formats are supported:
+```yaml
+scoreboard:
+  header: '&x&f&f&1&1&a&a&lTNTRUN'
+
+scoreboard:
+  header: '<#ff11aa>&lTNTRUN'
+
+scoreboard:
+  header: '&c&lTNTRUN'
+```
 
 From version 9.0, standard PlaceholderAPI placeholders can also be used in the scoreboard. In the example below, the player's monetary balance is displayed in the waiting scoreboard. This will update if the player purchases shop items or heads from the HeadsPlus menu.
 ### Section from _config.yml_:
