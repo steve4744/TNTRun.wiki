@@ -21,13 +21,13 @@ From version 9.0, standard PlaceholderAPI placeholders can also be used in the s
 ```yaml
 # set scoreboard text
 scoreboard:
-  # Scoreboard Title
+   # Scoreboard Title
    header: '&6&lTNTRUN'
    displaydoublejumps: true
    removefromspectators: true
    # Waiting scoreboard config
    waiting:
-  - '&fWelcome to TNTRun'                  # title message
+   - '&fWelcome to TNTRun'                  # title message
    - '&a '
    - '&fArena: &6&l{ARENA}'                # arena name
    - '&b '
@@ -42,7 +42,7 @@ scoreboard:
    - '&fMoney: %vault_eco_balance%'        # Example placeholder displaying player's balance
    # Playing scoreboard config
    playing:
-  - '&fPlaying TNTRun'
+   - '&fPlaying TNTRun'
    - '&fon arena: &6&l{ARENA}'             # Scoreboard title with arena name
    - '&b '
    - '&fPlayers: &a&l{PS}&7&l/&c&l{MPS}'   # players still active and max players
@@ -52,7 +52,7 @@ scoreboard:
    - '&fEnd in: &c&l{LIMIT}'               # seconds remaining before game ends
    - '&e '
    - '&fDouble Jumps: &6&l{DJ}'            # number of doublejumps remaining
-# Lobby scoreboard config
+   # Lobby scoreboard config
    lobby:
    - '&fWelcome to the TNTRun lobby'
    - '&a '
