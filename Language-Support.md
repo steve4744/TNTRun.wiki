@@ -58,7 +58,7 @@ Thanks to the following people for supporting the project with translations in t
 * Divergente, Adrien(Skywok) &rarr; French
 * crafter23456, zermarvt &rarr; German
 * Manu(sodanomanuel06) &rarr; Italian
-* namakemono-san, KazufuyuStudio, Ra-gu &rarr; Japanese
+* namakemono-san, KazufuyuStudio, Ra-gu, 宮谷奏志 (soushimiyatani0210) &rarr; Japanese
 * hoehoetvhss &rarr; Korean
 * themarwik &rarr; Norwegian
 * mrtajniak, olek_azot &rarr; Polish
