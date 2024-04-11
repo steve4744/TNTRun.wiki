@@ -39,7 +39,7 @@ The following language options are some of those available on Crowdin. If your l
 |[Swedish](https://crowdin.com/project/tntrunreloaded/sv) | sv-SE | ![sv-SE translation](https://img.shields.io/badge/dynamic/json?color=blue&label=sv-SE&style=flat&query=%24.progress.19.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Tamil](https://crowdin.com/project/tntrunreloaded/ta) | in-TA | ![in-TA translation](https://img.shields.io/badge/dynamic/json?color=blue&label=in-TA&style=flat&query=%24.progress.10.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 |[Ukranian](https://crowdin.com/project/tntrunreloaded/uk) | uk-UA | ![uk translation](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=uk-UA&style=flat&query=%24.progress.20.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
-|[Welsh](https://crowdin.com/project/tntrunreloaded/cy) | cy-GB | ![cy translation](https://img.shields.io/badge/dynamic/json?color=blue&label=cy&style=flat&query=%24.progress.2.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
+|[Welsh](https://crowdin.com/project/tntrunreloaded/cy) | cy-GB | ![cy translation](https://img.shields.io/badge/dynamic/json?color=blue&label=cy&style=flat&logo=crowdin&query=%24.progress[?(@.data.languageId==%27cy%27)].data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-15085313-493087.json)
 
 
 ## Using Crowdin
