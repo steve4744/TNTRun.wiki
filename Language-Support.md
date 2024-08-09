@@ -62,7 +62,7 @@ Thanks to the following people for supporting the project with translations in t
 * namakemono-san, KazufuyuStudio, Ra-gu, 宮谷奏志 (soushimiyatani0210) &rarr; Japanese
 * hoehoetvhss &rarr; Korean
 * themarwik &rarr; Norwegian
-* mrtajniak, olek_azot &rarr; Polish
+* mrtajniak, olek_azot, Zarobek Tiktok (zaton231) &rarr; Polish
 * Ricardo Sal (ricsal)  &rarr; Portuguese
 * TioPiñi &rarr; Spanish
 * DanteMinecraft, GabbelitoV2  &rarr; Swedish
