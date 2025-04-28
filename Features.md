@@ -12,8 +12,8 @@ The following list of features applies to the latest release and so not all feat
 1. [Join fee currency can be money or Minecraft material](#join-fee)
 1. [Configurable anti-camping system](#anti-camping-system)
 1. [Custom messages](#custom-messages)
-1. [Formatting codes support](#)
-1. [Full tab completion based on permissions](#)
+1. [Formatting codes support](#formatting codes)
+1. [Full tab completion based on permissions](#tab-completion)
 1. [Kits - can be enabled per arena](#)
 1. [Heads - interfaces with HeadsPlus plugin](#)
 1. [Signs](/steve4744/TNTRun/wiki/Signs)
@@ -102,5 +102,16 @@ When the arena countdown reaches 5 seconds, all the players in the arena are tel
 
 ## Custom messages
 All in-game messages are customisable in the _messages.yml_ file. A message can be suppressed by setting the value to an empty string using 2 single quotes.
-See the [Languages](/steve4744/TNTrun/wiki/Language-Support) section for information on translating the messages into your chosen language.
+See the [Language Support](/steve4744/TNTrun/wiki/Language-Support) section for information on translating the messages into your chosen language.
+
+
+## Formatting Codes
+Most of the strings in _messages.yml_ support Bukkit colour (&6) and formatting (&l) codes as well as hex/rgb colours (<#ff11aa>). See the [Scoreboard](/steve4744/TNTrun/wiki/Scoreboard) section for details on using colour codes in the scorebboards.
+
+
+## Tab-completion
+Full tab completion for all commands is enabled. Players will only be able to see commands that they have permissions to use.
+
+
+## Kits
 
