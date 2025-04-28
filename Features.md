@@ -15,9 +15,9 @@ The following list of features applies to the latest release and so not all feat
 1. [Formatting codes support](#formatting-codes)
 1. [Full tab completion based on permissions](#tab-completion)
 1. [Kits - can be enabled per arena](#kits)
-1. [Heads - interfaces with HeadsPlus plugin](#)
+1. [Heads - interfaces with HeadsPlus plugin](#heads)
 1. [Signs](/steve4744/TNTRun/wiki/Signs)
-1. [Configurable per-arena time limit](#)
+1. [Configurable per-arena time limit](#time-limit)
 1. [Configurable per-arena countdown](#)
 1. [Configurable sounds](#)
 1. [Customisable arena join menu](#)
@@ -137,4 +137,22 @@ Item slot 9 in the hotbar will always be the configured 'leave' item for the are
 
 
 ## Heads
+An optional feature is to allow players to purchase different heads to wear during the game. To enable this feature you will need to have the plugin [HeadsPlus by Thatsmusic99](https://www.spigotmc.org/resources/headsplus-1-8-x-1-13-x.40265/) installed on your server.
+
+After joining the arena, players can use a hotbar item to open the HeadsPlus interface and purchase a head to wear during the game. The head is automatically equipped on the player's head when purchased, and removed at the end of the game.
+
+Players will need the permission node below to use this feature.
+```yaml
+tntrun.heads: true
+```
+
+The price for each head is set in _plugins\HeadsPlus\customheads.yml_. The default price is 10.0 and is set in the same file, so if you want all heads to be free just change the default price to 0.0.
+
+You may need to explicitly set permission below if players can buy heads at 0 cost even with a price set.
+```yaml
+headsplus.bypass.cost: false
+```
+
+## Time limit
+
 
