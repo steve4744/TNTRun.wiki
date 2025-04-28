@@ -24,7 +24,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Autojoin command to join first available arena](#auto-join)
 1. [In-game scoreboard](/steve4744/TNTrun/wiki/Scoreboard)
 1. [Titles and bossbars](#titles-and-bossbars)
-1. [Spectator system](#)
+1. [Spectator system](#spectators)
 1. [Player stats](#)
 1. [Leader board](#)
 1. [Auto updating leader board sign](#)
@@ -101,7 +101,9 @@ When the arena countdown reaches 5 seconds, all the players in the arena are tel
 
 
 ## Custom messages
-All in-game messages are customisable in the _messages.yml_ file. A message can be suppressed by setting the value to an empty string using 2 single quotes.
+All in-game messages are customisable in the _messages.yml_ file. A message can be suppressed by setting the value to an empty string using 2 single quotes.  
+The messages can be reloaded using command _**/trsetup reloadmsg**_.
+
 See the [Language Support](/steve4744/TNTrun/wiki/Language-Support) section for information on translating the messages into your chosen language.
 
 
@@ -188,3 +190,9 @@ To filter arenas on whether they have pvp enabled or not, use command _**/tr aut
 
 
 ## Titles and Bossbars
+Titles and bossbars can be enabled/disabled in the plugin config file - see the [Configuration](/steve4744/TNTrun/wiki/Configuration) section.  
+The title messages can be configured in _titles.yml_ and reloaded with command _**/trsetup reloadtitles**_.
+The bossbar messages can be configured in _bars.yml_ and reloaded with command _**/trsetup reloadbars**_.
+
+
+## Spectators
