@@ -11,7 +11,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Join fee can be set per arena](#join-fee)
 1. [Join fee currency can be money or Minecraft material](#join-fee)
 1. [Configurable anti-camping system](#anti-camping-system)
-1. [Custom messages](#)
+1. [Custom messages](#custom-messages)
 1. [Formatting codes support](#)
 1. [Full tab completion based on permissions](#)
 1. [Kits - can be enabled per arena](#)
@@ -93,7 +93,12 @@ public void onPlayerJoinArena(PlayerJoinArenaEvent event) {
 ```
 
 ## Join fee
-Each arena can be configured to charge a fee to join the arena. This can be monetary or any Minecraft item such gold_nuggets. This can be enabled using commands `/trsetup setfee` and (to use a minecraft item) `/trsetup setcurrency`.
+Each arena can be configured to charge a fee to join the arena. This can be monetary or any Minecraft item such gold_nuggets. This can be enabled using commands `/trsetup setfee` and (to use a minecraft item as currency) `/trsetup setcurrency`.
 
 
 ## Anti-camping system
+When the arena countdown reaches 5 seconds, all the players in the arena are teleported back to the arena spawn point. This can be disabled or amended in the plugin config file.
+
+
+## Custom messages
+ 
