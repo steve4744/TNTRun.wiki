@@ -25,8 +25,8 @@ The following list of features applies to the latest release and so not all feat
 1. [In-game scoreboard](/steve4744/TNTrun/wiki/Scoreboard)
 1. [Titles and bossbars](#titles-and-bossbars)
 1. [Spectator system](#spectators)
-1. [Player stats](#)
-1. [Leader board](#)
+1. [Player stats](#player-stats)
+1. [Leader board](#leaderboard)
 1. [Auto updating leader board sign](#)
 1. [Arena leave checker](#)
 1. [Customizable shop](#)
@@ -196,3 +196,25 @@ The bossbar messages can be configured in _bars.yml_ and reloaded with command _
 
 
 ## Spectators
+When a player loses a game he automatically becomes a spectator in that arena. The player can fly within the arena bounds but cannot interact with players or blocks within the arena and is invisible to other players.  
+Spectators are given a tracking item (default compass) as a hotbar item which can be used to teleport to any of the remaining players in the arena.
+
+To join an arena as a spectator players need permission _tntrun.spectate_ with command _**/tr spectate [arena]**_.
+
+The signs configuration in _config.yml_ has a setting to allow players clicking on a sign of an in-game arena to join as spectators
+```yaml
+signs:
+   allowspectate: true
+```
+
+The invitation message configuration in _config.yml_ also includes a setting to allow players to join an in-game arena as a spectator by clicking the message.
+
+
+## Player stats
+A total of the number of games played and the number of games won by each player is recorded by default in file _stats.yml_. MySQL can also be used in place of the file to record player stats - the settings are configured in _config.yml_.
+
+Stats can be enabled/disabled per arena in arena config file.  
+There is also a setting to only record stats if a minimum number of players start the game.
+
+
+## Leaderboard
