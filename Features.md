@@ -101,4 +101,6 @@ When the arena countdown reaches 5 seconds, all the players in the arena are tel
 
 
 ## Custom messages
- 
+All in-game messages are customisable in the _messages.yml_ file. A message can be suppressed by setting the value to an empty string using 2 single quotes.
+See the [Languages](/steve4744/TNTrun/wiki/Language-Support) section for information on translating the messages into your chosen language.
+
