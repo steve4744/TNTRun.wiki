@@ -184,15 +184,15 @@ items:
 #
 # set scoreboard text
 scoreboard:
-  # all scoreboard entries support hex/rgb colours, gradients and Bukkit format codes.
-  # Examples: 
-  # header: '<#ff11aa>&lTNTRUN'
-  # header: '<GRADIENT:2C08BA>TNTRUN</GRADIENT:028A97>
+   # all scoreboard entries support hex/rgb colours, gradients and Bukkit format codes.
+   # Examples: 
+   # header: '<#ff11aa>&lTNTRUN'
+   # header: '<GRADIENT:2C08BA>TNTRUN</GRADIENT:028A97>
    header: '&6&lTNTRUN'
    displaydoublejumps: false
    removefromspectators: true
    waiting:
-  - '&fWelcome to TNTRun'
+   - '&fWelcome to TNTRun'
    - '&a '
    - '&fArena: &6&l{ARENA}'
    - '&b '
@@ -202,7 +202,7 @@ scoreboard:
    - '&d'
    - '&fStarting in: &6&l{COUNT}'
    playing:
-  - '&fPlaying TNTRun'
+   - '&fPlaying TNTRun'
    - '&fon arena: &6&l{ARENA}'
    - '&b '
    - '&fPlayers: &a&l{PS}&7&l/&c&l{MPS}'
@@ -210,15 +210,15 @@ scoreboard:
    - '&fLost Players: &a&l{LOST}'
    - '&2 '
    - '&fEnd in: &c&l{LIMIT}'
-  lobby:
-  - '&fWelcome to the TNTRun lobby'
-  - '&a '
-  - '&fNumber of Arenas: %tntrun_arena_count%'
-  - '&b '
-  - '&fGames played: %tntrun_played%'
-  - '&fGames won: %tntrun_wins%'
-  - '&c '
-  - '&fTNTRun_reloaded v%tntrun_version%'
+   lobby:
+   - '&fWelcome to the TNTRun lobby'
+   - '&a '
+   - '&fNumber of Arenas: %tntrun_arena_count%'
+   - '&b '
+   - '&fGames played: %tntrun_played%'
+   - '&fGames won: %tntrun_wins%'
+   - '&c '
+   - '&fTNTRun_reloaded v%tntrun_version%'
 #
 # configure stats - set database to 'file' (to use stats.yml) or 'sql' (to use a MySQL database)
 database: file
@@ -252,17 +252,48 @@ signs:
 #
 # bungeecord settings
 bungeecord:
+   # enable if part of bungeecord network
    enabled: false
+   # name of hub server
    hub: lobby
+   # get arena status using MOTD
    useMOTD: true
-   useUUID: false
-   stopserver: false
+   # set to true to select a random arena after every game
    randomarena: true
+   # set to true to stop the server at the end of a game
+   stopserver: false
+   # if true players real UUIDs will be used (if forwarded by the proxy server)
+   useUUID: false
+   # if false players will join the tntrun lobby when joining the server and at the end of a game
+   teleporttohub: true
+   # if true players with 'spectate' permission will join as a player if the arena has not started
+   playorspectate: false
+   # if false the default Bukkit join message will not be displayed
+   showdefaultjoinmessage: true
 #
 # currency symbols to use with message strings
 currency:
   prefix: ''
   suffix: ' coins'
+#
+# should a player's inventory be dropped if the player dies in the arena
+ondeath:
+  dropitems: true
+#
+# number of seconds after game starts before blocks start to break
+onstart:
+  delay: 0
+#
+# should a player's hunger and health bars be filled on joining the arena
+onjoin:
+  fillhunger: true
+  fillhealth: false
+#
+# setting this to true will prevent arrows being picked up and re-used
+removearrows: false
+#
+# disable player collisions
+disablecollisions: false
 #
 # default language file
 language: en-GB
