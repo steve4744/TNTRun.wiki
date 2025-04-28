@@ -12,7 +12,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Join fee currency can be money or Minecraft material](#join-fee)
 1. [Configurable anti-camping system](#anti-camping-system)
 1. [Custom messages](#custom-messages)
-1. [Formatting codes support](#formatting codes)
+1. [Formatting codes support](#formatting-codes)
 1. [Full tab completion based on permissions](#tab-completion)
 1. [Kits - can be enabled per arena](#)
 1. [Heads - interfaces with HeadsPlus plugin](#)
