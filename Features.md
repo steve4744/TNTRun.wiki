@@ -114,7 +114,7 @@ Full tab completion for all commands is enabled. Players will only be able to se
 
 
 ## Kits
-A kit is a set of items, weapons, food and potions that can be allocated to players at the start of a game.
+A kit is a set of items, weapons, food and potions that can be allocated to players at the start of a game.  
 A kit is created with command _**/trsetup addkit [kitname]**_
 
 The addkit command adds all the items in your inventory including armour and active potion effects to the kit.
