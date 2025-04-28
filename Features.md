@@ -191,7 +191,7 @@ To filter arenas on whether they have pvp enabled or not, use command _**/tr aut
 
 ## Titles and Bossbars
 Titles and bossbars can be enabled/disabled in the plugin config file - see the [Configuration](/steve4744/TNTrun/wiki/Configuration) section.  
-The title messages can be configured in _titles.yml_ and reloaded with command _**/trsetup reloadtitles**_.
+The title messages can be configured in _titles.yml_ and reloaded with command _**/trsetup reloadtitles**_.  
 The bossbar messages can be configured in _bars.yml_ and reloaded with command _**/trsetup reloadbars**_.
 
 
