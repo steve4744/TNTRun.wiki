@@ -8,9 +8,9 @@ The following list of features applies to the latest release and so not all feat
 1. [Force-start command with permission](#force-start-command)
 1. [Custom Events](#custom-events)
 1. [Parties](/steve4744/TNTRun/wiki/Parties)
-1. [Join fee can be set per arena](#)
-1. [Join fee currency can be money or Minecraft material](#)
-1. [Configurable anti-camping system](#)
+1. [Join fee can be set per arena](#join-fee)
+1. [Join fee currency can be money or Minecraft material](#join-fee)
+1. [Configurable anti-camping system](#anti-camping-system)
 1. [Custom messages](#)
 1. [Formatting codes support](#)
 1. [Full tab completion based on permissions](#)
@@ -92,4 +92,8 @@ public void onPlayerJoinArena(PlayerJoinArenaEvent event) {
 }
 ```
 
-## Parties
+## Join fee
+Each arena can be configured to charge a fee to join the arena. This can be monetary or any Minecraft item such gold_nuggets. This can be enabled using commands `/trsetup setfee` and (to use a minecraft item) `/trsetup setcurrency`.
+
+
+## Anti-camping system
