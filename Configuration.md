@@ -86,8 +86,10 @@ invitationmessage:
   excludeoriginator: false
 #
 # if enabled players can create and join TNTRun parties
+# alternatively, the AlessioDP Parties plugin can be used
 parties:
   enabled: true
+  usePartiesPlugin: false
 #
 # configure arena join menu
 menu:
