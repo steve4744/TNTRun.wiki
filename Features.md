@@ -14,7 +14,7 @@ The following list of features applies to the latest release and so not all feat
 1. [Custom messages](#custom-messages)
 1. [Formatting codes support](#formatting-codes)
 1. [Full tab completion based on permissions](#tab-completion)
-1. [Kits - can be enabled per arena](#)
+1. [Kits - can be enabled per arena](#kits)
 1. [Heads - interfaces with HeadsPlus plugin](#)
 1. [Signs](/steve4744/TNTRun/wiki/Signs)
 1. [Configurable per-arena time limit](#)
@@ -114,4 +114,26 @@ Full tab completion for all commands is enabled. Players will only be able to se
 
 
 ## Kits
+A kit is a set of items, weapons, food and potions that can be allocated to players at the start of a game.
+A kit is created with command _**/trsetup addkit [kitname]**_
+
+The addkit command adds all the items in your inventory including armour and active potion effects to the kit.
+Kits are enabled on a per arena basis using command _**/trsetup enablekits [arena]**_
+Players joining an arena (with kits enabled) will be allocated a random kit from those that have been created. If there is only one kit, everyone will receive the same kit.
+
+A kit can also be linked to an arena using command _**/trsetup linkkit {arena} {kit}**_. Every player joining the arena will then receive the same kit.
+
+If more than one kit is linked to an arena, by default players will receive a random kit from this list. To force all players to receive the same linked kit, set the following in the _{arena}.yml_ file.
+```yaml
+randomLinkedKit: false
+```
+
+The list of available kits can be displayed with command _**/tr listkits**_
+The contents of a kit can be displayed with command _**/tr listkit [kitname]**_
+A kit can be deleted with command _**/trsetup deletekit [kitname]**_
+
+Item slot 9 in the hotbar will always be the configured 'leave' item for the arena unless removed in the config.
+
+
+## Heads
 
