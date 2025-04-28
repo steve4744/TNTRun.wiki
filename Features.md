@@ -80,13 +80,16 @@ The current list of events are:
 Each custom player event will give you the player object and also the arena.
 The arena events will return the arena object.
 
+Example usage:
 ```
 @EventHandler
 public void onPlayerJoinArena(PlayerJoinArenaEvent event) {
 
     Player player = event.getPlayer();
-    [String](http://www.google.com/search?hl=en&q=allinurl%3Adocs.oracle.com+javase+docs+api+string) arena = event.getArena().getArenaName();
+    String arena = event.getArena().getArenaName();
 
     getLogger().info("TNTRun_reloaded: Player " + player.getName() + " has joined arena " + arena.getArenaName())
 }
 ```
+
+## Parties
