@@ -81,7 +81,7 @@ Each custom player event will give you the player object and also the arena.
 The arena events will return the arena object.
 
 Example usage:
-```
+```java
 @EventHandler
 public void onPlayerJoinArena(PlayerJoinArenaEvent event) {
 
@@ -106,7 +106,7 @@ See the [Language Support](/steve4744/TNTrun/wiki/Language-Support) section for 
 
 
 ## Formatting Codes
-Most of the strings in _messages.yml_ support Bukkit colour (&6) and formatting (&l) codes as well as hex/rgb colours (<#ff11aa>). See the [Scoreboard](/steve4744/TNTrun/wiki/Scoreboard) section for details on using colour codes in the scorebboards.
+Most of the strings in _messages.yml_ support Bukkit colour (_&6_) and formatting (_&l_) codes as well as hex/rgb colours (_<#ff11aa>_). See the [Scoreboard](/steve4744/TNTrun/wiki/Scoreboard) section for details on using colour codes in the scorebboards.
 
 
 ## Tab-completion
