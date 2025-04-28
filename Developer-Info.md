@@ -1,6 +1,6 @@
 If you wish to develop TNTRun_reloaded further or import it into your own plugin then TNTRun has a Maven repository currently hosted by jfrog.
 
-The repo on jfrog no longer exists!
+**Note: The repo on jfrog no longer exists!**
 
 ## Maven Dependency Info
 Repository Info:
