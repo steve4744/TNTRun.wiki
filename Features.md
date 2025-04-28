@@ -18,12 +18,12 @@ The following list of features applies to the latest release and so not all feat
 1. [Heads - interfaces with HeadsPlus plugin](#heads)
 1. [Signs](/steve4744/TNTRun/wiki/Signs)
 1. [Configurable per-arena time limit](#time-limit)
-1. [Configurable per-arena countdown](#)
-1. [Configurable sounds](#)
-1. [Customisable arena join menu](#)
-1. [Autojoin command to join first available arena](#)
+1. [Configurable per-arena countdown](#countdown)
+1. [Configurable sounds](#sounds)
+1. [Customisable arena join menu](#join-menu)
+1. [Autojoin command to join first available arena](#auto-join)
 1. [In-game scoreboard](/steve4744/TNTrun/wiki/Scoreboard)
-1. [Titles and bossbars](#)
+1. [Titles and bossbars](#titles-and-bossbars)
 1. [Spectator system](#)
 1. [Player stats](#)
 1. [Leader board](#)
@@ -137,7 +137,7 @@ Item slot 9 in the hotbar will always be the configured 'leave' item for the are
 
 
 ## Heads
-An optional feature is to allow players to purchase different heads to wear during the game. To enable this feature you will need to have the plugin [HeadsPlus by Thatsmusic99](https://www.spigotmc.org/resources/headsplus-1-8-x-1-13-x.40265/) installed on your server.
+An optional feature is to allow players to purchase different heads to wear during the game. To enable this feature you will need to have the plugin [HeadsPlus by Thatsmusic99](https://www.spigotmc.org/resources/40265/) installed on your server.
 
 After joining the arena, players can use a hotbar item to open the HeadsPlus interface and purchase a head to wear during the game. The head is automatically equipped on the player's head when purchased, and removed at the end of the game.
 
@@ -154,5 +154,37 @@ headsplus.bypass.cost: false
 ```
 
 ## Time limit
+A time limit can be set per arena with command _**/trsetup settimelimit {arena} {seconds}**_  
+The default is 300 seconds. If no time limit is required then set the number of seconds to zero.
 
 
+## Countdown
+Once the minimum number of players to start the game has been reached, the countdown will commence. The default countdown is 10 seconds and can be changed with the command _**/trsetup setcountdown {arena} {seconds}**_ 
+
+
+## Sounds
+Sounds can be configured in the plugin config file. See the [Configuration](/steve4744/TNTrun/wiki/Configuration) section for details.
+
+
+## Join menu
+The arena join menu allows TNTRun_reloaded arenas to be selected from an inventory menu. This is accessed using the _**/tr join**_ command without specifying an arena name. The command is avaiable to all players by default but can be disabled by disallowing permission _tntrun.joinmenu_.
+
+The list of arenas can be limited to only show enabled arenas in the _config.yml_.
+
+The clickable items (TNT by default) and the coloured tiles can be changed in the _config.yml_ file.  
+The menu heading and other text can be changed in the _messages.yml_ file.
+
+```yaml
+menutitle: '&1TNTRun_reloaded Arenas'
+menuarenaname: '&a{ARENA}'
+menutext: '&5Players: &6{PS}/{MPS}'
+menufee: '&5Join Fee: &6{FEE}'
+menupvp: '&5PVP: &6Enabled'
+```
+
+## Auto join
+To automatically join the arena with most waiting players, the command _**/tr autojoin**_ can be used.  
+To filter arenas on whether they have pvp enabled or not, use command _**/tr autojoin [pvp | nopvp]**_
+
+
+## Titles and Bossbars
