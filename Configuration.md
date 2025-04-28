@@ -93,10 +93,19 @@ parties:
 #
 # configure arena join menu
 menu:
-   item: TNT
-   pvpitem: IRON_BLOCK
-   panecolor: LIGHT_BLUE
-   includedisabled: false
+  # set menu item for non-PVP arenas
+  item: TNT
+  # set menu item for PVP arenas
+  pvpitem: IRON_BLOCK
+  # set menu background colour
+  panecolor: LIGHT_BLUE
+  # should disabled arenas be included in the menu
+  includedisabled: false
+#
+# configure arena config menu
+configmenu:
+  # set 'lore' to false to not display the help text when hovering over each menu item
+  lore: true
 #
 # configure sounds
 sounds:
@@ -115,6 +124,11 @@ sounds:
      sound: BLOCK_SAND_BREAK
      volume: 5
      pitch: 1.0
+  invitationmessage:
+    enabled: false
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 10
+    pitch: 1.0
 #
 # if enabled, all players in arena teleport to arena spawn when countdown = 5 seconds
 anticamping:
@@ -130,7 +144,7 @@ doublejumps:
   multiplier: 1.5
   height: 0.7
 #
-# set GUI items while waiting for arena start
+# set hotbar items while waiting for arena start
 items:
    vote:
       use: true
@@ -149,7 +163,7 @@ items:
       slot: 2
    stats:
       use: true
-      material: REDSTONE
+      material: PLAYER_HEAD
       name: '&2&lSTATS'
       slot: 3
    heads:
@@ -170,6 +184,10 @@ items:
 #
 # set scoreboard text
 scoreboard:
+  # all scoreboard entries support hex/rgb colours, gradients and Bukkit format codes.
+  # Examples: 
+  # header: '<#ff11aa>&lTNTRUN'
+  # header: '<GRADIENT:2C08BA>TNTRUN</GRADIENT:028A97>
    header: '&6&lTNTRUN'
    displaydoublejumps: false
    removefromspectators: true
@@ -192,6 +210,15 @@ scoreboard:
    - '&fLost Players: &a&l{LOST}'
    - '&2 '
    - '&fEnd in: &c&l{LIMIT}'
+  lobby:
+  - '&fWelcome to the TNTRun lobby'
+  - '&a '
+  - '&fNumber of Arenas: %tntrun_arena_count%'
+  - '&b '
+  - '&fGames played: %tntrun_played%'
+  - '&fGames won: %tntrun_wins%'
+  - '&c '
+  - '&fTNTRun_reloaded v%tntrun_version%'
 #
 # configure stats - set database to 'file' (to use stats.yml) or 'sql' (to use a MySQL database)
 database: file
