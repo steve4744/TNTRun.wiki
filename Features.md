@@ -44,7 +44,10 @@ Multiple arenas can be created in a world or across multiple worlds. The plugin 
 
 
 ## Automatic arena regeneration
-At the end of a game all the blocks broken by players stepping on them will be automatically regenerated. The time allowed for the regeneration (before players can rejoin the arena) can be configured in the config file.
+At the end of a game all the blocks broken by players stepping on them will be automatically regenerated. The time allowed for the regeneration (before players can rejoin the arena) can be set in the config file for each arena. The default is 60 ticks (3 seconds).
+
+## Configurable block destroy delay
+If your arena experiences some lag or delay before blocks are broken underneath a player, the 'game level destroy delay' setting can be changed in the arena config file. The default is 8 ticks which should be good for the majority of arenas.
 
 
 ## Force-start voting system
