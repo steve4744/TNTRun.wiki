@@ -5,8 +5,8 @@ The following list of features applies to the latest release and so not all feat
 1. [Automatic arena regeneration](#automatic-arena-regeneration)
 1. [Configurable block destroy delay](#configurable-block-destroy-delay)
 1. [Force-start voting system](#force-start-voting-system)
-1. [Force-start command with permission](#)
-1. [Custom Events](#)
+1. [Force-start command with permission](#force-start-command)
+1. [Custom Events](#custom-events)
 1. [Parties](/steve4744/TNTRun/wiki/Parties)
 1. [Join fee can be set per arena](#)
 1. [Join fee currency can be money or Minecraft material](#)
@@ -61,3 +61,21 @@ If 'minplayers' is changed to 4, two votes would not be enough to force-start th
 In this case 3 votes would be required as 3/4 (75%) is greater than the 'votepercent'.
 
 The value of 'votepercent' is specified as a decimal between 0 and 1. The default is 0.75.
+
+## Force start command
+If you wish to give certain players the ability to force start an arena before the minimum number of players has been achieved, they can be given the 'tntrun.start' permission. They will then be able to run the command '/tntrun start [arena]'.
+
+
+## Custom events
+The current list of events are:
+
+    PlayerJoinArenaEvent
+    PlayerLeaveArenaEvent
+    PlayerWinArenaEvent
+    PlayerSpectateArenaEvent
+    ArenaStartEvent
+    ArenaTimeoutEvent
+    RewardWinnerEvent
+
+Each custom player event will give you the player object and also the arena.
+The arena events will return the arena object.
