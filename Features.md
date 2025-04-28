@@ -43,6 +43,10 @@ The following list of features applies to the latest release and so not all feat
 Multiple arenas can be created in a world or across multiple worlds. The plugin is fully compatible with the Multiverse group of plugins.
 
 
+## Automatic arena regeneration
+At the end of a game all the blocks broken by players stepping on them will be automatically regenerated. The time allowed for the regeneration (before players can rejoin the arena) can be configured in the config file.
+
+
 ## Force-start voting system
 Players waiting in an arena can vote to force-start the arena before the minimum number of players is reached. The number of votes required is determined by the values of 'votepercent' and 'minplayers' set for the arena.
 
